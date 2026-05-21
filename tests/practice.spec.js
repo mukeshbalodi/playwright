@@ -103,6 +103,7 @@ test('test demo', async ({ page }) => {
     expect(color).toBe('rgb(26, 126, 31)'); // change expected value if needed
 
     const count = await page.getByRole('link', { name: 'API' }).count();
+    
 
     console.log(`Total number of API links: ${count}`);
 

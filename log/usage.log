@@ -1,0 +1,1080 @@
+2026-05-19 17:09:28 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-19 17:09:28 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-19 17:09:28 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-19 17:09:28 - [32minfo[39m: SDK run started with id: 5cc42377-7073-4476-9005-3781413f9939
+2026-05-19 17:09:28 - [31merror[39m: Error: userName or accessKey is not defined
+    at BrowserStackSetup.preInitialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:5686)
+    at BrowserStackSetup.initialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:9498)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12491
+    at PerformanceTester.measure (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:9371)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:10807
+    at run (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:20570)
+    at Object.geMKI (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:1840)
+    at captureError (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:2042)
+    at Object.tDmFK (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:13215)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:14692
+2026-05-19 17:11:16 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-19 17:11:16 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-19 17:11:16 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-19 17:11:16 - [32minfo[39m: SDK run started with id: fa7e36a1-9cc2-416b-8dd8-fcb4b8f97a88
+2026-05-19 17:11:16 - [31merror[39m: Error: userName or accessKey is not defined
+    at BrowserStackSetup.preInitialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:5686)
+    at BrowserStackSetup.initialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:9498)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12491
+    at PerformanceTester.measure (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:9371)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:10807
+    at run (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:20570)
+    at Object.geMKI (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:1840)
+    at captureError (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:2042)
+    at Object.tDmFK (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:13215)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:14692
+2026-05-19 17:28:22 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-19 17:28:22 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-19 17:28:22 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-19 17:28:22 - [32minfo[39m: SDK run started with id: 4f355f88-ca56-4454-91ba-61ba0a5fc922
+2026-05-19 17:28:22 - [31merror[39m: Error: userName or accessKey is not defined
+    at BrowserStackSetup.preInitialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:5686)
+    at BrowserStackSetup.initialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:9498)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12491
+    at PerformanceTester.measure (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:9371)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:10807
+    at run (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:20570)
+    at Object.geMKI (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:1840)
+    at captureError (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:2042)
+    at Object.tDmFK (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:13215)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:14692
+2026-05-19 17:29:38 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-19 17:29:38 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-19 17:29:38 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-19 17:29:38 - [32minfo[39m: SDK run started with id: 629ce226-18e2-4c4a-a514-97f04fbb066d
+2026-05-19 17:29:38 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-05-19 17:29:38 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2026-05-19 17:29:38 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\enque\.browserstack\cli\binary-win-x64.exe
+2026-05-19 17:29:46 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\enque\.browserstack\cli\binary-win-x64.exe,sdk'
+2026-05-19 17:29:47 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"4a341e9c-a873-4fea-81db-056aedeb4fe4","listen":"127.0.0.1:5400","port":"5400"}
+2026-05-19 17:29:47 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-19 17:29:47 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: 4a341e9c-a873-4fea-81db-056aedeb4fe4 and listen address: 127.0.0.1:5400
+2026-05-19 17:29:47 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2026-05-19 17:29:47 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test"], parsedConfig=[]
+2026-05-19 17:29:49 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2026-05-19 17:29:49 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-19 17:29:49 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=4a341e9c-a873-4fea-81db-056aedeb4fe4
+2026-05-19 17:29:49 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-19 17:29:49 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test"]
+2026-05-19 17:29:49 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-19 17:29:49 - [31merror[39m: Error: playwright/lib/common/configLoader.js doesn't exist.
+    at exports.requirePWModule (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:91885)
+    at getUserPlaywrightConfig (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:6622)
+    at Object.lJvPE (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:9818)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:14844
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-05-19 17:29:49 - [31merror[39m: Size mismatch
+2026-05-19 17:29:49 - [31merror[39m: Size mismatch
+2026-05-19 17:30:46 - [32minfo[39m: Shutdown triggered by SIGHUP
+2026-05-19 17:30:46 - [31merror[39m: [ClientTroubleShootingService] Process Interruption details not found: {}
+2026-05-19 17:30:46 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2026-05-19 17:30:46 - [32minfo[39m: [GrpcClient] Stopping bin session
+2026-05-19 17:30:46 - [32minfo[39m: stop: stopBinSession build_link=null hashed_id=null o11y_uuid=mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz
+2026-05-19 17:30:46 - [31merror[39m: [GrpcClient] StopBinSession error: 14 UNAVAILABLE: No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: 
+2026-05-19 17:30:46 - [31merror[39m: [GrpcClient] Error in stopBinSession: Error: 14 UNAVAILABLE: No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: 
+    at callErrorFromStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\call.js:32:19)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client.js:193:76)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client-interceptors.js:367:141)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client-interceptors.js:327:181)
+    at E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\resolving-call.js:135:78
+    at process.processTicksAndRejections (node:internal/process/task_queues:77:11)
+for call at
+    at ServiceClientImpl.makeUnaryRequest (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client.js:161:32)
+    at ServiceClientImpl.stopBinSession (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\make-client.js:105:19)
+    at _0x44dde3 (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\grpcClient.js:1:10972)
+    at new Promise (<anonymous>)
+    at GrpcClient.stopBinSession (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\grpcClient.js:1:10904)
+    at BrowserstackCLI.stop (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:14767)
+    at BrowserStackSetup.intExitHandler (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:21100)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  code: 14,
+  details: 'No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: ',
+  metadata: Metadata {
+    internalRepr: Map(0) {},
+    opaqueData: Map(0) {},
+    options: {}
+  }
+}
+2026-05-19 17:30:46 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2026-05-19 17:30:46 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2026-05-19 17:33:48 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-19 17:33:48 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-19 17:33:48 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-19 17:33:48 - [32minfo[39m: SDK run started with id: 96026d76-68d7-4f65-8a66-a5f1b58a2338
+2026-05-19 17:33:48 - [31merror[39m: Error: userName or accessKey is not defined
+    at BrowserStackSetup.preInitialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:5686)
+    at BrowserStackSetup.initialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:9498)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12491
+    at PerformanceTester.measure (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:9371)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:10807
+    at run (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:20570)
+    at Object.geMKI (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:1840)
+    at captureError (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:2042)
+    at Object.tDmFK (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:13215)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:14692
+2026-05-20 08:52:46 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-20 08:52:46 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-20 08:52:46 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-20 08:52:46 - [32minfo[39m: SDK run started with id: 3665075b-677c-4dc0-b4ec-b7ff0d80f8f8
+2026-05-20 08:52:46 - [31merror[39m: Error: userName or accessKey is not defined
+    at BrowserStackSetup.preInitialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:5686)
+    at BrowserStackSetup.initialize (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:9498)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:12491
+    at PerformanceTester.measure (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:9371)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\performance\performance-tester.js:1:10807
+    at run (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:20570)
+    at Object.geMKI (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:1840)
+    at captureError (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:2042)
+    at Object.tDmFK (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:13215)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js:2:14692
+2026-05-20 08:57:10 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-20 08:57:10 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-20 08:57:10 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-20 08:57:10 - [32minfo[39m: SDK run started with id: 94069ef3-939a-44e8-8a6a-a26ed2cdaa66
+2026-05-20 08:57:10 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-05-20 08:57:10 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2026-05-20 08:57:11 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\enque\.browserstack\cli\binary-win-x64.exe
+2026-05-20 08:57:12 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\enque\.browserstack\cli\binary-win-x64.exe,sdk'
+2026-05-20 08:57:13 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"f60ffba3-be0d-45b0-8f43-85e556a2cacb","listen":"127.0.0.1:5400","port":"5400"}
+2026-05-20 08:57:13 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 08:57:13 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: f60ffba3-be0d-45b0-8f43-85e556a2cacb and listen address: 127.0.0.1:5400
+2026-05-20 08:57:13 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2026-05-20 08:57:13 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test"], parsedConfig=[]
+2026-05-20 08:57:15 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2026-05-20 08:57:15 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 08:57:15 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=f60ffba3-be0d-45b0-8f43-85e556a2cacb
+2026-05-20 08:57:15 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 08:57:15 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test"]
+2026-05-20 08:57:15 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 08:57:15 - [31merror[39m: Error: playwright/lib/common/configLoader.js doesn't exist.
+    at exports.requirePWModule (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\helper.js:1:91885)
+    at getUserPlaywrightConfig (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:6622)
+    at Object.lJvPE (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:9818)
+    at E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\playwright\command.js:2:14844
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-05-20 09:03:52 - [32minfo[39m: Shutdown triggered by SIGINT
+2026-05-20 09:03:52 - [31merror[39m: [ClientTroubleShootingService] Process Interruption details not found: {}
+2026-05-20 09:03:52 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2026-05-20 09:03:52 - [32minfo[39m: [GrpcClient] Stopping bin session
+2026-05-20 09:03:52 - [32minfo[39m: stop: stopBinSession build_link=null hashed_id=null o11y_uuid=b1ojvb87eidrscnjp7uyau2rx8mlmvgqkighxe2h
+2026-05-20 09:03:52 - [31merror[39m: [GrpcClient] StopBinSession error: 14 UNAVAILABLE: No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: 
+2026-05-20 09:03:52 - [31merror[39m: [GrpcClient] Error in stopBinSession: Error: 14 UNAVAILABLE: No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: 
+    at callErrorFromStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\call.js:32:19)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client.js:193:76)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client-interceptors.js:367:141)
+    at Object.onReceiveStatus (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client-interceptors.js:327:181)
+    at E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\resolving-call.js:135:78
+    at process.processTicksAndRejections (node:internal/process/task_queues:77:11)
+for call at
+    at ServiceClientImpl.makeUnaryRequest (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\client.js:161:32)
+    at ServiceClientImpl.stopBinSession (E:\SaintGPlaywrightScrapper\node_modules\@grpc\grpc-js\build\src\make-client.js:105:19)
+    at _0x44dde3 (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\grpcClient.js:1:10972)
+    at new Promise (<anonymous>)
+    at GrpcClient.stopBinSession (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\grpcClient.js:1:10904)
+    at BrowserstackCLI.stop (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\v2\browserstackCLI.js:1:14767)
+    at BrowserStackSetup.intExitHandler (E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\helpers\BrowserStackSetup.js:1:21100)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  code: 14,
+  details: 'No connection established. Last error: Error: connect ECONNREFUSED 127.0.0.1:5400. Resolution note: ',
+  metadata: Metadata {
+    internalRepr: Map(0) {},
+    opaqueData: Map(0) {},
+    options: {}
+  }
+}
+2026-05-20 09:03:52 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2026-05-20 09:03:52 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2026-05-20 09:03:52 - [31merror[39m: [BrowserstackCLI] CLI process exited with code 1 after ready — gRPC calls will fail
+2026-05-20 09:03:57 - [32minfo[39m: [BrowserstackCLI] stop: shutting down CLI
+2026-05-20 09:04:00 - [33mwarn[39m: [BrowserstackCLI] stop: process exit timeout, forcing kill
+2026-05-20 09:04:00 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-05-20 09:07:31 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-20 09:07:31 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-20 09:07:31 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test
+2026-05-20 09:07:31 - [32minfo[39m: SDK run started with id: 3be006d3-d164-4787-a5c0-924355facc25
+2026-05-20 09:07:31 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-05-20 09:07:32 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2026-05-20 09:07:32 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\enque\.browserstack\cli\binary-win-x64.exe
+2026-05-20 09:07:34 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\enque\.browserstack\cli\binary-win-x64.exe,sdk'
+2026-05-20 09:07:34 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"b799dc50-32c2-4790-bce3-338ae36a7fc1","listen":"127.0.0.1:5400","port":"5400"}
+2026-05-20 09:07:34 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:34 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: b799dc50-32c2-4790-bce3-338ae36a7fc1 and listen address: 127.0.0.1:5400
+2026-05-20 09:07:34 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2026-05-20 09:07:34 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test"], parsedConfig=[]
+2026-05-20 09:07:36 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2026-05-20 09:07:36 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:36 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:36 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:36 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test"]
+2026-05-20 09:07:36 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:39 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:39 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:39 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:39 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:39 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:39 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:39 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:39 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:39 - [32minfo[39m: Setting up TestInfo directory at E:\SaintGPlaywrightScrapper\log\.obs_test_details-default
+2026-05-20 09:07:39 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: created instance for target=8120:0, state=TestFrameworkState.INIT_TEST
+2026-05-20 09:07:39 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: saved instance contextId=a163202978357d9317562ea0dedf6b33ac28fa5c2cba686179e7e0bdacb88e46 target=8120:0
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:07:42 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:07:42 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:07:42 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:07:42 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=21868:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=edf25f9c2d7cca43ac5415453f2a309b5676a3cc8d3a4e63487e731a759facca target=21868:0
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-5418d50214edf83dc61a
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - invalid Login',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-5418d50214edf83dc61a',
+  test_name: 'invalid Login',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    '  // playwright test code with proxies, cookies and other data\n' +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    "  await page.goto('https://practice.expandtesting.com/login');\n" +
+    "  await page.locator('#username').type('practice');\n" +
+    "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+    "  await page.locator('#submit-login').click();\n" +
+    "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:37:42.432Z',
+  test_scope: 'practice.spec.js - invalid Login',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js invalid Login'
+}
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=25688:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=ebb209b4c2901395c61e8aef1240b64559d9a4d606a2e201c71ebf1bc3963fcc target=25688:0
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testId: f6a0bfe98f2f97f03782-d8d9448cd18fcccfd51a
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+  test_result: 'pending',
+  automate_session_name: 'downloadSaintGImagesAndSpecs.spec.js - Download images and generate CSV',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\downloadSaintGImagesAndSpecs.spec.js',
+  test_id: 'f6a0bfe98f2f97f03782-d8d9448cd18fcccfd51a',
+  test_name: 'Download images and generate CSV',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\downloadSaintGImagesAndSpecs.spec.js',
+  test_code: 'async ({\n' +
+    '  page\n' +
+    '}) => {\n' +
+    '  test.setTimeout(0);\n' +
+    "  console.log('\\n===================================');\n" +
+    "  console.log('🚀 SCRIPT STARTED');\n" +
+    "  console.log('===================================\\n');\n" +
+    '  const productUrls = readUrlsFromCSV(CSV_FILE);\n' +
+    '  console.log(`\\n📦 Total Product URLs: ${productUrls.length}`);\n' +
+    '\n' +
+    '  // ==========================================\n' +
+    '  // CSV HEADER\n' +
+    '  // ==========================================\n' +
+    '\n' +
+    "  let csvContent = 'Image ID,Product Name,Product Price,Product URL,Image URL,Product ID,Description,Other Information,Sustainability\\n';\n" +
+    '  console.log(`✅ CSV Header Created`);\n' +
+    '\n' +
+    '  // ==========================================\n' +
+    '  // PRODUCT COUNTER\n' +
+    '  // ==========================================\n' +
+    '\n' +
+    '  let productCounter = 10269;\n' +
+    '\n' +
+    '  // ==========================================\n' +
+    '  // LOOP PRODUCT URLS\n' +
+    '  // ==========================================\n' +
+    '\n' +
+    '  for (const productUrl of productUrls) {\n' +
+    "    console.log('\\n===================================');\n" +
+    '    console.log(`🌐 Opening Product URL`);\n' +
+    '    console.log(productUrl);\n' +
+    "    console.log('===================================\\n');\n" +
+    '    try {\n' +
+    '      // ==========================================\n' +
+    '      // OPEN PAGE\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      console.log(`⏳ Navigating To Page...`);\n' +
+    '      await page.goto(productUrl, {\n' +
+    "        waitUntil: 'domcontentloaded',\n" +
+    '        timeout: 60000\n' +
+    '      });\n' +
+    '      console.log(`✅ Page Loaded`);\n' +
+    '      await page.waitForTimeout(5000);\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // PRODUCT NAME\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      console.log(`🔍 Extracting Product Name...`);\n' +
+    "      let productName = '';\n" +
+    '      try {\n' +
+    "        productName = await page.locator('h1, .product-single__title, .product-title').first().textContent();\n" +
+    '        console.log(`✅ Product Name: ${productName}`);\n' +
+    '      } catch {\n' +
+    '        console.log(`❌ Product Name Not Found`);\n' +
+    "        productName = '';\n" +
+    '      }\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      console.log(`🔍 Extracting Product Price...`);\n' +
+    "      let productPrice = '';\n" +
+    '      try {\n' +
+    '        // FIRST TRY REGULAR PRICE ONLY\n' +
+    '        // This avoids matching "product__price on-sale"\n' +
+    '\n' +
+    '        productPrice = await page.locator("span.product__price:not(.on-sale)").first().textContent();\n' +
+    '        productPrice = cleanText(productPrice);\n' +
+    '        console.log(`✅ Regular Price Found: ${productPrice}`);\n' +
+    '      } catch {\n' +
+    '        console.log(`⚠️ Regular Price Not Found`);\n' +
+    '        try {\n' +
+    '          // SECOND TRY SALE PRICE\n' +
+    '\n' +
+    '          productPrice = await page.locator("span.product__price.on-sale").first().textContent();\n' +
+    '          productPrice = cleanText(productPrice);\n' +
+    '          console.log(`✅ On Sale Price Found: ${productPrice}`);\n' +
+    '        } catch {\n' +
+    '          console.log(`❌ Product Price Not Found`);\n' +
+    "          productPrice = '';\n" +
+    '        }\n' +
+    '      }\n' +
+    '      // ==========================================\n' +
+    '      // PRODUCT ID\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      console.log(`🔍 Extracting Product ID...`);\n' +
+    "      let productId = '';\n" +
+    '      try {\n' +
+    `        productId = await page.locator("[class='product-single__sku']").first().textContent();\n` +
+    '        console.log(`✅ Product ID: ${productId}`);\n' +
+    '      } catch {\n' +
+    '        console.log(`❌ Product ID Not Found`);\n' +
+    "        productId = '';\n" +
+    '      }\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // DESCRIPTION\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    "      const description = await getAccordionContent(page, 'Description');\n" +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // OTHER INFORMATION\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    "      const otherInformation = await getAccordionContent(page, 'Other Information');\n" +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // SUSTAINABILITY\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    "      const sustainability = await getAccordionContent(page, 'Sustainability');\n" +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // PRODUCT HANDLE\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      const productHandle = productCounter.toString();\n' +
+    '      console.log(`🏷️ Product Handle: ${productHandle}`);\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // IMAGE URLS\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      console.log(`🖼️ Extracting Image URLs...`);\n' +
+    `      const imageUrls = await page.$$eval("[class='product__thumb-item'] img", images => {\n` +
+    '        const unique = new Set();\n' +
+    '        images.forEach(img => {\n' +
+    '          let src = img.src;\n' +
+    '          if (src) {\n' +
+    "            src = src.split('?')[0];\n" +
+    "            if (src.startsWith('//')) {\n" +
+    "              src = 'https:' + src;\n" +
+    '            }\n' +
+    '            unique.add(src);\n' +
+    '          }\n' +
+    '        });\n' +
+    '        return [...unique];\n' +
+    '      });\n' +
+    '      console.log(`✅ Images Found: ${imageUrls.length}`);\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // NO IMAGES\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      if (imageUrls.length === 0) {\n' +
+    "        console.log('❌ No Images Found');\n" +
+    '        productCounter++;\n' +
+    '        continue;\n' +
+    '      }\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // DOWNLOAD IMAGES\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      let imageIndex = 1;\n' +
+    '      for (const imageUrl of imageUrls) {\n' +
+    '        try {\n' +
+    '          console.log(`\\n⬇️ Processing Image ${imageIndex}`);\n' +
+    "          const extension = path.extname(imageUrl) || '.jpg';\n" +
+    '          const imageName = `${productHandle}_${imageIndex}`;\n' +
+    '          const fileName = `${imageName}${extension}`;\n' +
+    '          const filePath = path.join(IMAGE_FOLDER, fileName);\n' +
+    '          console.log(`📝 Image Name: ${imageName}`);\n' +
+    '          await downloadImage(imageUrl, filePath);\n' +
+    '          console.log(`✅ Downloaded: ${fileName}`);\n' +
+    '\n' +
+    '          // ==========================================\n' +
+    '          // CSV ROW\n' +
+    '          // ==========================================\n' +
+    '\n' +
+    '          csvContent += `"${imageName}","${cleanText(productName)}","${cleanText(productPrice)}","${productUrl}","${imageUrl}","${cleanText(productId)}","${cleanText(description)}","${cleanText(otherInformation)}","${cleanText(sustainability)}"\\n`;\n' +
+    '          console.log(`✅ CSV Row Added`);\n' +
+    '          imageIndex++;\n' +
+    '        } catch (err) {\n' +
+    '          console.log(`❌ Image Download Failed: ${err}`);\n' +
+    '        }\n' +
+    '      }\n' +
+    '      console.log(`\\n✅ Product Completed Successfully`);\n' +
+    '\n' +
+    '      // ==========================================\n' +
+    '      // NEXT PRODUCT COUNTER\n' +
+    '      // ==========================================\n' +
+    '\n' +
+    '      productCounter++;\n' +
+    '    } catch (err) {\n' +
+    '      console.log(`❌ Failed Product: ${productUrl}`);\n' +
+    '      console.log(err);\n' +
+    '    }\n' +
+    '  }\n' +
+    '\n' +
+    '  // ==========================================\n' +
+    '  // SAVE CSV\n' +
+    '  // ==========================================\n' +
+    '\n' +
+    '  console.log(`\\n💾 Saving CSV File...`);\n' +
+    '  fs.writeFileSync(OUTPUT_CSV, csvContent);\n' +
+    "  console.log('\\n===================================');\n" +
+    "  console.log('🎉 ALL IMAGES DOWNLOADED');\n" +
+    '  console.log(`📄 CSV SAVED: ${OUTPUT_CSV}`);\n' +
+    "  console.log('===================================');\n" +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:37:42.442Z',
+  test_scope: 'downloadSaintGImagesAndSpecs.spec.js - Download images and generate CSV',
+  test_scopes: [],
+  test_rerun_name: ' firefox downloadSaintGImagesAndSpecs.spec.js Download images and generate CSV'
+}
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=25068:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=03a37a034e25e99fb79a3d66b9998ebf9e2fc13591f48a4e699a488c5f20c90c target=25068:0
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testId: 3ce58d2b916910e491ce-8c946f4c371f0818db1c
+2026-05-20 09:07:42 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+  test_result: 'pending',
+  automate_session_name: 'SaintGUrlExtractor.spec.js - Extract all product URLs from all pages',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\SaintGUrlExtractor.spec.js',
+  test_id: '3ce58d2b916910e491ce-8c946f4c371f0818db1c',
+  test_name: 'Extract all product URLs from all pages',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\SaintGUrlExtractor.spec.js',
+  test_code: 'async ({\n' +
+    '  page\n' +
+    '}) => {\n' +
+    '  // Increase timeout\n' +
+    '  test.setTimeout(0);\n' +
+    '  const allUrls = new Set();\n' +
+    "  await page.goto('https://www.saintg.in/collections/all', {\n" +
+    "    waitUntil: 'domcontentloaded'\n" +
+    '  });\n' +
+    '  let pageNumber = 1;\n' +
+    '  while (true) {\n' +
+    '    console.log(`\\nScraping Page: ${pageNumber}`);\n' +
+    '\n' +
+    '    // =====================================\n' +
+    '    // WAIT SMALL TIME\n' +
+    '    // =====================================\n' +
+    '\n' +
+    '    await page.waitForTimeout(3000);\n' +
+    '\n' +
+    '    // =====================================\n' +
+    '    // EXTRACT PRODUCT URLS\n' +
+    '    // =====================================\n' +
+    '\n' +
+    `    const urls = await page.$$eval('a[href*="/products/"]', elements => {\n` +
+    '      const unique = new Set();\n' +
+    '      elements.forEach(el => {\n' +
+    '        let href = el.href;\n' +
+    "        if (href && href.includes('/products/')) {\n" +
+    "          href = href.split('?')[0];\n" +
+    '          unique.add(href);\n' +
+    '        }\n' +
+    '      });\n' +
+    '      return [...unique];\n' +
+    '    });\n' +
+    '\n' +
+    '    // Add URLs\n' +
+    '    urls.forEach(url => allUrls.add(url));\n' +
+    '    console.log(`URLs On Current Page: ${urls.length}`);\n' +
+    '    console.log(`Total Unique URLs: ${allUrls.size}`);\n' +
+    '\n' +
+    '    // =====================================\n' +
+    '    // NEXT BUTTON\n' +
+    '    // =====================================\n' +
+    '\n' +
+    `    const nextButton = page.locator("//a[@title='Next']");\n` +
+    '\n' +
+    '    // Check existence\n' +
+    '    const exists = await nextButton.count();\n' +
+    '\n' +
+    '    // Stop if no next page\n' +
+    '    if (exists === 0) {\n' +
+    "      console.log('\\nNo More Pages Found');\n" +
+    '      break;\n' +
+    '    }\n' +
+    '\n' +
+    '    // Check if visible\n' +
+    '    const visible = await nextButton.first().isVisible();\n' +
+    '    if (!visible) {\n' +
+    "      console.log('\\nNext Button Not Visible');\n" +
+    '      break;\n' +
+    '    }\n' +
+    "    console.log('Clicking Next Page...');\n" +
+    '\n' +
+    '    // =====================================\n' +
+    '    // CLICK NEXT\n' +
+    '    // =====================================\n' +
+    '\n' +
+    '    await nextButton.first().click();\n' +
+    '\n' +
+    '    // Wait after click\n' +
+    "    await page.waitForLoadState('networkidle');\n" +
+    '    pageNumber++;\n' +
+    '  }\n' +
+    '\n' +
+    '  // =====================================\n' +
+    '  // SAVE CSV\n' +
+    '  // =====================================\n' +
+    '\n' +
+    "  let csv = 'ProductURL\\n';\n" +
+    '  [...allUrls].forEach(url => {\n' +
+    '    csv += `"${url}"\\n`;\n' +
+    '  });\n' +
+    "  fs.writeFileSync('all_product_urls.csv', csv);\n" +
+    "  console.log('\\n====================================');\n" +
+    '  console.log(`FINAL URL COUNT: ${allUrls.size}`);\n' +
+    "  console.log('CSV SAVED SUCCESSFULLY');\n" +
+    "  console.log('====================================');\n" +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:37:42.471Z',
+  test_scope: 'SaintGUrlExtractor.spec.js - Extract all product URLs from all pages',
+  test_scopes: [],
+  test_rerun_name: ' firefox SaintGUrlExtractor.spec.js Extract all product URLs from all pages'
+}
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:07:42 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:42 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:44 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:07:44 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:07:44 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=7264:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:07:44 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=5bfd6d2e01bd244cf16c3e76547e6b9841b473ade96ac284f1f0b7a510db0acf target=7264:0
+2026-05-20 09:07:44 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-52b0b8323a39f5366efe
+2026-05-20 09:07:44 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - valid Login',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-52b0b8323a39f5366efe',
+  test_name: 'valid Login',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    '  // playwright test code with proxies, cookies and other data\n' +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    `  const username = page.locator("[name='user-name']");\n` +
+    `  const password = page.locator("[name='password']");\n` +
+    `  const submitButton = page.locator("input[type='submit']");\n` +
+    "  await page.goto('https://www.saucedemo.com/');\n" +
+    "  await username.type('standard_user');\n" +
+    "  await password.type('secret_sauce');\n" +
+    '  await submitButton.click();\n' +
+    `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+    `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+    `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+    "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+    "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+    '\n' +
+    "  await page.locator('.shopping_cart_link').click();\n" +
+    `  await page.locator("[name='checkout']").click();\n` +
+    `  await page.locator("[name='firstName']").type('John');\n` +
+    `  await page.locator("[name='lastName']").type('Doe');\n` +
+    `  await page.locator("[name='postalCode']").type('12345');\n` +
+    `  await page.locator("[name='continue']").click();\n` +
+    '  console.log("clciked on continue button");\n' +
+    `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+    '  console.log("Total price is correct");\n' +
+    `  await page.locator("[name='finish']").click();\n` +
+    '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+    '  console.log("Order is completed successfully");\n' +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:37:44.666Z',
+  test_scope: 'practice.spec.js - valid Login',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js valid Login'
+}
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:07:44 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:44 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: b799dc50-32c2-4790-bce3-338ae36a7fc1
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:07:46 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:07:46 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=23932:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:07:46 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=0affbf4e98b06d89cfdef3e58b0bb5a73797892348ed4110e3f93e1fc40664f4 target=23932:0
+2026-05-20 09:07:46 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-cd3b48389e99f0354c96
+2026-05-20 09:07:46 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - @Web client App Login ',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-cd3b48389e99f0354c96',
+  test_name: '@Web client App Login ',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    "  const email = 'mukeshbalodi5@gmail.com';\n" +
+    "  const password = 'Hello@123';\n" +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+    "  await page.locator('#userEmail').type(email);\n" +
+    "  await page.locator('#userPassword').type(password);\n" +
+    `  await page.locator("[value='Login']").click();\n` +
+    `  await expect(page).toHaveTitle("Let's Shop");\n` +
+    `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+    `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+    "  await page.getByRole('button', {\n" +
+    "    name: 'ORDERS'\n" +
+    '  }).hover();\n' +
+    '  console.log("hovered on Cart icon");\n' +
+    "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+    '  console.log("Clicked on View button");\n' +
+    '  for (let i = 0; i < 5; i++) {\n' +
+    "    await page.getByRole('checkbox').nth(i).check();\n" +
+    "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+    '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+    '  }\n' +
+    '  for (let i = 0; i < 5; i++) {\n' +
+    "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+    "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+    '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+    '  }\n' +
+    "  await page.getByRole('button', {\n" +
+    "    name: 'orders'\n" +
+    '  }).click();\n' +
+    '  console.log("Clicked on Orders button");\n' +
+    '  //await page.waitForTimeout(5000);\n' +
+    '}',
+  test_tags: [ 'Web' ],
+  test_started_at: '2026-05-20T03:37:46.646Z',
+  test_scope: 'practice.spec.js - @Web client App Login ',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js @Web client App Login '
+}
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:07:46 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:07:46 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2026-05-20 09:07:46 - [32minfo[39m: [GrpcClient] Stopping bin session
+2026-05-20 09:07:49 - [32minfo[39m: [GrpcClient] StopBinSession successful
+2026-05-20 09:07:49 - [32minfo[39m: stop: stopBinSession build_link=https://automate.browserstack.com/dashboard/v2/builds/40c3f784a1124694ab0560664e10086a592a126e hashed_id=40c3f784a1124694ab0560664e10086a592a126e o11y_uuid=ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y
+2026-05-20 09:07:49 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2026-05-20 09:07:49 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2026-05-20 09:07:54 - [32minfo[39m: [BrowserstackCLI] stop: shutting down CLI
+2026-05-20 09:07:54 - [32minfo[39m: [BrowserstackCLI] stop: CLI process exited
+2026-05-20 09:07:54 - [32minfo[39m: Visit https://automation.browserstack.com/builds/ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y to view build report, insights, and many more debugging information all at one place!
+
+2026-05-20 09:07:54 - [31merror[39m: [BrowserstackCLI] CLI process exited with code null after ready — gRPC calls will fail
+2026-05-20 09:07:54 - [33mwarn[39m: Unable to show build URL, as build capability is not used
+2026-05-20 09:07:54 - [32minfo[39m: SDK run ended for id: 3be006d3-d164-4787-a5c0-924355facc25, testhub id: ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y
+2026-05-20 09:07:57 - [32minfo[39m: Deleting E:\SaintGPlaywrightScrapper\playwright-browserstack-sdk.config.js
+2026-05-20 09:07:57 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop
+2026-05-20 09:19:12 - [32minfo[39m: Reading configs from E:\SaintGPlaywrightScrapper\browserstack.yml
+2026-05-20 09:19:12 - [32minfo[39m: Log Directory has been set to E:\SaintGPlaywrightScrapper\log
+2026-05-20 09:19:12 - [32minfo[39m: Running SDK with args C:\Program Files\nodejs\node.exe E:\SaintGPlaywrightScrapper\node_modules\browserstack-node-sdk\src\bin\runner.js playwright test tests/practice.spec.js
+2026-05-20 09:19:12 - [32minfo[39m: SDK run started with id: 06f35d2f-597f-440a-a21e-f1989f399b64
+2026-05-20 09:19:12 - [32minfo[39m: Project and debug logs are captured by default. To disable, set disableAutoCaptureLogs: true in config.
+2026-05-20 09:19:12 - [32minfo[39m: [BrowserstackCLI] startMain: Starting main process
+2026-05-20 09:19:12 - [32minfo[39m: [CLIUtils] Current CLI Path Found: C:\Users\enque\.browserstack\cli\binary-win-x64.exe
+2026-05-20 09:19:13 - [32minfo[39m: [BrowserstackCLI] spawning command='C:\Users\enque\.browserstack\cli\binary-win-x64.exe,sdk'
+2026-05-20 09:19:14 - [32minfo[39m: [BrowserstackCLI] CLI params loaded: {"id":"9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb","listen":"127.0.0.1:5400","port":"5400"}
+2026-05-20 09:19:14 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:19:14 - [32minfo[39m: [GrpcClient] Initialized gRPC client with bin session id: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb and listen address: 127.0.0.1:5400
+2026-05-20 09:19:14 - [32minfo[39m: [GrpcClient] startBinSession: Calling startBinSession
+2026-05-20 09:19:14 - [32minfo[39m: [GrpcClient] setCliArgs: cliArgs=["playwright","test","tests/practice.spec.js"], parsedConfig=[]
+2026-05-20 09:19:15 - [32minfo[39m: [GrpcClient] StartBinSession successful
+2026-05-20 09:19:15 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:19:15 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:15 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:19:15 - [32minfo[39m: [BrowserstackCLI] setCliArgs: cliArgs=["playwright","test","tests/practice.spec.js"]
+2026-05-20 09:19:15 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:19:18 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:18 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:19:18 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:19:18 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:19:18 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:19:18 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:18 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:19:18 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:19:18 - [32minfo[39m: Setting up TestInfo directory at E:\SaintGPlaywrightScrapper\log\.obs_test_details-default
+2026-05-20 09:19:18 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: created instance for target=24896:0, state=TestFrameworkState.INIT_TEST
+2026-05-20 09:19:18 - [32minfo[39m: [PlaywrightTestFramework] trackPlaywrightInstance: saved instance contextId=ce101fd1f90f5aa30ae28299b49223d9c9c328bd4e5da888781041848cef52fb target=24896:0
+2026-05-20 09:19:20 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:20 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:19:20 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:21 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:19:21 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:19:21 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=16796:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:19:21 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=41a5b3e7b19396c6485f5e6e2a98410e03a03482de3f51cce81c8825bce8ec8c target=16796:0
+2026-05-20 09:19:21 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-5418d50214edf83dc61a
+2026-05-20 09:19:21 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - invalid Login',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-5418d50214edf83dc61a',
+  test_name: 'invalid Login',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    '  // playwright test code with proxies, cookies and other data\n' +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    "  await page.goto('https://practice.expandtesting.com/login');\n" +
+    "  await page.locator('#username').type('practice');\n" +
+    "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+    "  await page.locator('#submit-login').click();\n" +
+    "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:49:21.041Z',
+  test_scope: 'practice.spec.js - invalid Login',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js invalid Login'
+}
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:19:21 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:21 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:23 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:19:23 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:19:23 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=23788:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:19:23 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=8ec50fa677826dfd101648c0586766a1ca1f1b74e5627916fe9a8068b4aab0d8 target=23788:0
+2026-05-20 09:19:23 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-52b0b8323a39f5366efe
+2026-05-20 09:19:23 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - valid Login',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-52b0b8323a39f5366efe',
+  test_name: 'valid Login',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    '  // playwright test code with proxies, cookies and other data\n' +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    `  const username = page.locator("[name='user-name']");\n` +
+    `  const password = page.locator("[name='password']");\n` +
+    `  const submitButton = page.locator("input[type='submit']");\n` +
+    "  await page.goto('https://www.saucedemo.com/');\n" +
+    "  await username.type('standard_user');\n" +
+    "  await password.type('secret_sauce');\n" +
+    '  await submitButton.click();\n' +
+    `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+    `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+    `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+    "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+    "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+    '\n' +
+    "  await page.locator('.shopping_cart_link').click();\n" +
+    `  await page.locator("[name='checkout']").click();\n` +
+    `  await page.locator("[name='firstName']").type('John');\n` +
+    `  await page.locator("[name='lastName']").type('Doe');\n` +
+    `  await page.locator("[name='postalCode']").type('12345');\n` +
+    `  await page.locator("[name='continue']").click();\n` +
+    '  console.log("clciked on continue button");\n' +
+    `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+    '  console.log("Total price is correct");\n' +
+    `  await page.locator("[name='finish']").click();\n` +
+    '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+    '  console.log("Order is completed successfully");\n' +
+    '}',
+  test_tags: [],
+  test_started_at: '2026-05-20T03:49:23.097Z',
+  test_scope: 'practice.spec.js - valid Login',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js valid Login'
+}
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:19:23 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:23 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Connected to gRPC server at 127.0.0.1:5400
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Connecting bin session
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] ConnectBinSession successful
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] loadModules: Loading modules
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] loadModules: binSessionId=9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] loading Modules.
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] Accessibility success=false
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] Starting as child process with session ID: 9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] startChild: client and channel already exist, stopping here
+2026-05-20 09:19:25 - [32minfo[39m: [Accessibility] afterTestHook state: accessibilityPlatform=undefined, bstackA11yShouldScan=true
+2026-05-20 09:19:25 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: created instance for target=25200:0, state=AutomationFrameworkState.CREATE
+2026-05-20 09:19:25 - [32minfo[39m: [PlaywrightAutomationFramework] trackPlaywrightInstance: saved instance contextId=8734ef2d8c3411755d249a919b4da9a5a6930038942e294ecf8ffea3d517db1e target=25200:0
+2026-05-20 09:19:25 - [32minfo[39m: [PlaywrightDriverModule] testId: a82b13b7c3b1c0abddfd-cd3b48389e99f0354c96
+2026-05-20 09:19:25 - [32minfo[39m: [PlaywrightDriverModule] testData from onAfterTest: {
+  uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+  test_framework_name: 'Playwright',
+  test_framework_version: '1.49.1',
+  test_logs: [],
+  test_hooks_finished: {},
+  test_hooks_started: {},
+  test_uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+  test_result: 'pending',
+  automate_session_name: 'practice.spec.js - @Web client App Login ',
+  test_file_path: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_id: 'a82b13b7c3b1c0abddfd-cd3b48389e99f0354c96',
+  test_name: '@Web client App Login ',
+  test_location: 'E:\\SaintGPlaywrightScrapper\\tests\\practice.spec.js',
+  test_code: 'async ({\n' +
+    '  browser\n' +
+    '}) => {\n' +
+    "  const email = 'mukeshbalodi5@gmail.com';\n" +
+    "  const password = 'Hello@123';\n" +
+    '  const context = await browser.newContext();\n' +
+    '  const page = await context.newPage();\n' +
+    "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+    "  await page.locator('#userEmail').type(email);\n" +
+    "  await page.locator('#userPassword').type(password);\n" +
+    `  await page.locator("[value='Login']").click();\n` +
+    `  await expect(page).toHaveTitle("Let's Shop");\n` +
+    `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+    `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+    "  await page.getByRole('button', {\n" +
+    "    name: 'ORDERS'\n" +
+    '  }).hover();\n' +
+    '  console.log("hovered on Cart icon");\n' +
+    "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+    '  console.log("Clicked on View button");\n' +
+    '  for (let i = 0; i < 5; i++) {\n' +
+    "    await page.getByRole('checkbox').nth(i).check();\n" +
+    "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+    '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+    '  }\n' +
+    '  for (let i = 0; i < 5; i++) {\n' +
+    "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+    "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+    '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+    '  }\n' +
+    "  await page.getByRole('button', {\n" +
+    "    name: 'orders'\n" +
+    '  }).click();\n' +
+    '  console.log("Clicked on Orders button");\n' +
+    '  //await page.waitForTimeout(5000);\n' +
+    '}',
+  test_tags: [ 'Web' ],
+  test_started_at: '2026-05-20T03:49:25.187Z',
+  test_scope: 'practice.spec.js - @Web client App Login ',
+  test_scopes: [],
+  test_rerun_name: ' firefox practice.spec.js @Web client App Login '
+}
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Sending TestSessionEvent
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] TestSessionEvent request successful
+2026-05-20 09:19:25 - [32minfo[39m: getting screenshots results.
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Sending LogCreatedEvent
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] LogCreatedEvent request successful
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Sending TestFrameworkEvent
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] TestFrameworkEvent request successful
+2026-05-20 09:19:25 - [32minfo[39m: [BrowserstackCLI] stop: CLI stop triggered
+2026-05-20 09:19:25 - [32minfo[39m: [GrpcClient] Stopping bin session
+2026-05-20 09:19:27 - [32minfo[39m: [GrpcClient] StopBinSession successful
+2026-05-20 09:19:27 - [32minfo[39m: stop: stopBinSession build_link=https://automate.browserstack.com/dashboard/v2/builds/40c3f784a1124694ab0560664e10086a592a126e hashed_id=40c3f784a1124694ab0560664e10086a592a126e o11y_uuid=hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt
+2026-05-20 09:19:27 - [32minfo[39m: [BrowserstackCLI] Unconfiguring modules
+2026-05-20 09:19:27 - [32minfo[39m: [BrowserstackCLI] stop: channel closed
+2026-05-20 09:19:32 - [32minfo[39m: [BrowserstackCLI] stop: shutting down CLI
+2026-05-20 09:19:32 - [32minfo[39m: [BrowserstackCLI] stop: CLI process exited
+2026-05-20 09:19:32 - [32minfo[39m: Visit https://automation.browserstack.com/builds/hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt to view build report, insights, and many more debugging information all at one place!
+
+2026-05-20 09:19:32 - [31merror[39m: [BrowserstackCLI] CLI process exited with code null after ready — gRPC calls will fail
+2026-05-20 09:19:32 - [33mwarn[39m: Unable to show build URL, as build capability is not used
+2026-05-20 09:19:32 - [32minfo[39m: SDK run ended for id: 06f35d2f-597f-440a-a21e-f1989f399b64, testhub id: hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt
+2026-05-20 09:19:35 - [32minfo[39m: Deleting E:\SaintGPlaywrightScrapper\playwright-browserstack-sdk.config.js
+2026-05-20 09:19:35 - [32minfo[39m: [BrowserstackCLI] stop: CLI is not running, skipping stop

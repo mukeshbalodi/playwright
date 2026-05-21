@@ -1,0 +1,3537 @@
+2026-05-19T11:59:47.902Z CLI info [main]    Server listening on port: 5400
+2026-05-19T11:59:47.945Z CLI info    Config : {"version":1,"browserstack":{"userName":"mukeshbalodi_37PuDh","accessKey":"PGUqJezkmSyzEvg9LpSp","projectName":"SaintGPlaywrightScrapper","buildName":"Playwright Build","local":true,"video":true,"networkLogs":true,"playwright":{"testDir":"tests","browsers":["chromium","firefox","webkit"],"testMatch":["**/*.spec.ts"],"timeout":300000}}}
+2026-05-19T11:59:47.949Z CLI info    Should start debug utility: undefined
+2026-05-19T11:59:47.950Z CLI info [testhub:module]   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  Starting testhub from 23004:0
+2026-05-19T11:59:47.951Z CLI info   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-19T11:59:47.952Z CLI info   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-19T11:59:48.135Z CLI info   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-19T11:59:48.136Z CLI info   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-19T11:59:48.136Z CLI info   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-19T11:59:49.157Z CLI info [testhub:module]   [4a341e9c-a873-4fea-81db-056aedeb4fe4]  startBuild: response=mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz
+2026-05-19T11:59:49.158Z CLI info  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-19T12:00:45.762Z CLI info [main]  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  Received graceful signal termination (SIGHUP), performing cleanup
+2026-05-19T12:00:45.763Z CLI info  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-19T12:00:45.769Z CLI info [main]  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  Uncaught Exception occurred, error: Error: kill ENOSYS, error stack trace: Error: kill ENOSYS
+    at process.kill (node:internal/process/per_thread:232:13)
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at Generator.next (<anonymous>)
+    at fulfilled (C:\snapshot\browserstack-binary\node_modules\tslib\tslib.js)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-05-19T12:00:45.769Z CLI info [main]  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  Upgrade available: Please update from beta to the latest stable version.
+2026-05-19T12:00:45.769Z CLI error [main]  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  error: Error: kill ENOSYS
+    at process.kill (node:internal/process/per_thread:232:13)
+    at C:\snapshot\browserstack-binary\cli\dist\index.js
+    at Generator.next (<anonymous>)
+    at fulfilled (C:\snapshot\browserstack-binary\node_modules\tslib\tslib.js)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-05-19T12:00:46.778Z CLI info [testhub:module]  [mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz]  [4a341e9c-a873-4fea-81db-056aedeb4fe4]  stopBuild: mqpflfkizqzkjkot8vlqnlarq2dmah3qbossn3tz request={"finished_at":"2026-05-19T12:00:45.763Z","finished_metadata":[{"reason":"signal_termination","signal":"SIGHUP"}],"custom_metadata":null} response={"data":""}
+2026-05-20T03:27:13.688Z CLI info [main]    Server listening on port: 5400
+2026-05-20T03:27:13.740Z CLI info    Config : {"version":1,"browserstack":{"userName":"env.BROWSERSTACK_USERNAME","accessKey":"env.BROWSERSTACK_ACCESS_KEY","projectName":"SaintGPlaywrightScrapper","buildName":"Playwright Build","local":true,"video":true,"networkLogs":true,"playwright":{"testDir":"tests","browsers":["chromium","firefox","webkit"],"testMatch":["**/*.spec.ts"],"timeout":300000}}}
+2026-05-20T03:27:13.741Z CLI info    Should start debug utility: undefined
+2026-05-20T03:27:13.742Z CLI info [testhub:module]   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  Starting testhub from 17432:0
+2026-05-20T03:27:13.743Z CLI info   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-20T03:27:13.744Z CLI info   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-20T03:27:13.985Z CLI info   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-20T03:27:13.986Z CLI info   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-20T03:27:13.986Z CLI info   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-20T03:27:14.737Z CLI info [testhub:module]   [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  startBuild: response=b1ojvb87eidrscnjp7uyau2rx8mlmvgqkighxe2h
+2026-05-20T03:27:14.738Z CLI info  [b1ojvb87eidrscnjp7uyau2rx8mlmvgqkighxe2h]  [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-20T03:33:52.469Z CLI info [main]  [b1ojvb87eidrscnjp7uyau2rx8mlmvgqkighxe2h]  [f60ffba3-be0d-45b0-8f43-85e556a2cacb]  Received graceful signal termination (SIGINT), performing cleanup
+2026-05-20T03:37:34.839Z CLI info [main]    Server listening on port: 5400
+2026-05-20T03:37:34.897Z CLI info    Config : {"version":1,"browserstack":{"userName":"env.BROWSERSTACK_USERNAME","accessKey":"env.BROWSERSTACK_ACCESS_KEY","projectName":"SaintGPlaywrightScrapper","buildName":"Playwright Build","local":true,"video":true,"networkLogs":true,"playwright":{"testDir":"tests","browsers":["chromium","firefox","webkit"],"testMatch":["**/*.spec.ts"],"timeout":300000}}}
+2026-05-20T03:37:34.898Z CLI info    Should start debug utility: undefined
+2026-05-20T03:37:34.899Z CLI info [testhub:module]   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Starting testhub from 19856:0
+2026-05-20T03:37:34.899Z CLI info   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-20T03:37:34.900Z CLI info   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-20T03:37:35.100Z CLI info   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-20T03:37:35.100Z CLI info   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-20T03:37:35.100Z CLI info   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-20T03:37:35.949Z CLI info [testhub:module]   [b799dc50-32c2-4790-bce3-338ae36a7fc1]  startBuild: response=ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y
+2026-05-20T03:37:35.950Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-20T03:37:42.470Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+    name: 'invalid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://practice.expandtesting.com/login');\n" +
+        "  await page.locator('#username').type('practice');\n" +
+        "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+        "  await page.locator('#submit-login').click();\n" +
+        "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+        '}'
+    },
+    identifier: 'invalid Login',
+    scope: 'invalid Login',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:37:42.432Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:42.481Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+    name: 'Download images and generate CSV',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  test.setTimeout(0);\n' +
+        "  console.log('\\n===================================');\n" +
+        "  console.log('🚀 SCRIPT STARTED');\n" +
+        "  console.log('===================================\\n');\n" +
+        '  const productUrls = readUrlsFromCSV(CSV_FILE);\n' +
+        '  console.log(`\\n📦 Total Product URLs: ${productUrls.length}`);\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // CSV HEADER\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        "  let csvContent = 'Image ID,Product Name,Product Price,Product URL,Image URL,Product ID,Description,Other Information,Sustainability\\n';\n" +
+        '  console.log(`✅ CSV Header Created`);\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // PRODUCT COUNTER\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  let productCounter = 10269;\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // LOOP PRODUCT URLS\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  for (const productUrl of productUrls) {\n' +
+        "    console.log('\\n===================================');\n" +
+        '    console.log(`🌐 Opening Product URL`);\n' +
+        '    console.log(productUrl);\n' +
+        "    console.log('===================================\\n');\n" +
+        '    try {\n' +
+        '      // ==========================================\n' +
+        '      // OPEN PAGE\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`⏳ Navigating To Page...`);\n' +
+        '      await page.goto(productUrl, {\n' +
+        "        waitUntil: 'domcontentloaded',\n" +
+        '        timeout: 60000\n' +
+        '      });\n' +
+        '      console.log(`✅ Page Loaded`);\n' +
+        '      await page.waitForTimeout(5000);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT NAME\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🔍 Extracting Product Name...`);\n' +
+        "      let productName = '';\n" +
+        '      try {\n' +
+        "        productName = await page.locator('h1, .product-single__title, .product-title').first().textContent();\n" +
+        '        console.log(`✅ Product Name: ${productName}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`❌ Product Name Not Found`);\n' +
+        "        productName = '';\n" +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      console.log(`🔍 Extracting Product Price...`);\n' +
+        "      let productPrice = '';\n" +
+        '      try {\n' +
+        '        // FIRST TRY REGULAR PRICE ONLY\n' +
+        '        // This avoids matching "product__price on-sale"\n' +
+        '\n' +
+        '        productPrice = await page.locator("span.product__price:not(.on-sale)").first().textContent();\n' +
+        '        productPrice = cleanText(productPrice);\n' +
+        '        console.log(`✅ Regular Price Found: ${productPrice}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`⚠️ Regular Price Not Found`);\n' +
+        '        try {\n' +
+        '          // SECOND TRY SALE PRICE\n' +
+        '\n' +
+        '          productPrice = await page.locator("span.product__price.on-sale").first().textContent();\n' +
+        '          productPrice = cleanText(productPrice);\n' +
+        '          console.log(`✅ On Sale Price Found: ${productPrice}`);\n' +
+        '        } catch {\n' +
+        '          console.log(`❌ Product Price Not Found`);\n' +
+        "          productPrice = '';\n" +
+        '        }\n' +
+        '      }\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT ID\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🔍 Extracting Product ID...`);\n' +
+        "      let productId = '';\n" +
+        '      try {\n' +
+        `        productId = await page.locator("[class='product-single__sku']").first().textContent();\n` +
+        '        console.log(`✅ Product ID: ${productId}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`❌ Product ID Not Found`);\n' +
+        "        productId = '';\n" +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // DESCRIPTION\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const description = await getAccordionContent(page, 'Description');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // OTHER INFORMATION\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const otherInformation = await getAccordionContent(page, 'Other Information');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // SUSTAINABILITY\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const sustainability = await getAccordionContent(page, 'Sustainability');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT HANDLE\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      const productHandle = productCounter.toString();\n' +
+        '      console.log(`🏷️ Product Handle: ${productHandle}`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // IMAGE URLS\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🖼️ Extracting Image URLs...`);\n' +
+        `      const imageUrls = await page.$$eval("[class='product__thumb-item'] img", images => {\n` +
+        '        const unique = new Set();\n' +
+        '        images.forEach(img => {\n' +
+        '          let src = img.src;\n' +
+        '          if (src) {\n' +
+        "            src = src.split('?')[0];\n" +
+        "            if (src.startsWith('//')) {\n" +
+        "              src = 'https:' + src;\n" +
+        '            }\n' +
+        '            unique.add(src);\n' +
+        '          }\n' +
+        '        });\n' +
+        '        return [...unique];\n' +
+        '      });\n' +
+        '      console.log(`✅ Images Found: ${imageUrls.length}`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // NO IMAGES\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      if (imageUrls.length === 0) {\n' +
+        "        console.log('❌ No Images Found');\n" +
+        '        productCounter++;\n' +
+        '        continue;\n' +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // DOWNLOAD IMAGES\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      let imageIndex = 1;\n' +
+        '      for (const imageUrl of imageUrls) {\n' +
+        '        try {\n' +
+        '          console.log(`\\n⬇️ Processing Image ${imageIndex}`);\n' +
+        "          const extension = path.extname(imageUrl) || '.jpg';\n" +
+        '          const imageName = `${productHandle}_${imageIndex}`;\n' +
+        '          const fileName = `${imageName}${extension}`;\n' +
+        '          const filePath = path.join(IMAGE_FOLDER, fileName);\n' +
+        '          console.log(`📝 Image Name: ${imageName}`);\n' +
+        '          await downloadImage(imageUrl, filePath);\n' +
+        '          console.log(`✅ Downloaded: ${fileName}`);\n' +
+        '\n' +
+        '          // ==========================================\n' +
+        '          // CSV ROW\n' +
+        '          // ==========================================\n' +
+        '\n' +
+        '          csvContent += `"${imageName}","${cleanText(productName)}","${cleanText(productPrice)}","${productUrl}","${imageUrl}","${cleanText(productId)}","${cleanText(description)}","${cleanText(otherInformation)}","${cleanText(sustainability)}"\\n`;\n' +
+        '          console.log(`✅ CSV Row Added`);\n' +
+        '          imageIndex++;\n' +
+        '        } catch (err) {\n' +
+        '          console.log(`❌ Image Download Failed: ${err}`);\n' +
+        '        }\n' +
+        '      }\n' +
+        '      console.log(`\\n✅ Product Completed Successfully`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // NEXT PRODUCT COUNTER\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      productCounter++;\n' +
+        '    } catch (err) {\n' +
+        '      console.log(`❌ Failed Product: ${productUrl}`);\n' +
+        '      console.log(err);\n' +
+        '    }\n' +
+        '  }\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // SAVE CSV\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  console.log(`\\n💾 Saving CSV File...`);\n' +
+        '  fs.writeFileSync(OUTPUT_CSV, csvContent);\n' +
+        "  console.log('\\n===================================');\n" +
+        "  console.log('🎉 ALL IMAGES DOWNLOADED');\n" +
+        '  console.log(`📄 CSV SAVED: ${OUTPUT_CSV}`);\n' +
+        "  console.log('===================================');\n" +
+        '}'
+    },
+    identifier: 'Download images and generate CSV',
+    scope: 'Download images and generate CSV',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+    vc_filepath: '',
+    location: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:37:42.442Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' firefox downloadSaintGImagesAndSpecs.spec.js Download images and generate CSV'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:42.493Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+    name: 'Extract all product URLs from all pages',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  // Increase timeout\n' +
+        '  test.setTimeout(0);\n' +
+        '  const allUrls = new Set();\n' +
+        "  await page.goto('https://www.saintg.in/collections/all', {\n" +
+        "    waitUntil: 'domcontentloaded'\n" +
+        '  });\n' +
+        '  let pageNumber = 1;\n' +
+        '  while (true) {\n' +
+        '    console.log(`\\nScraping Page: ${pageNumber}`);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // WAIT SMALL TIME\n' +
+        '    // =====================================\n' +
+        '\n' +
+        '    await page.waitForTimeout(3000);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // EXTRACT PRODUCT URLS\n' +
+        '    // =====================================\n' +
+        '\n' +
+        `    const urls = await page.$$eval('a[href*="/products/"]', elements => {\n` +
+        '      const unique = new Set();\n' +
+        '      elements.forEach(el => {\n' +
+        '        let href = el.href;\n' +
+        "        if (href && href.includes('/products/')) {\n" +
+        "          href = href.split('?')[0];\n" +
+        '          unique.add(href);\n' +
+        '        }\n' +
+        '      });\n' +
+        '      return [...unique];\n' +
+        '    });\n' +
+        '\n' +
+        '    // Add URLs\n' +
+        '    urls.forEach(url => allUrls.add(url));\n' +
+        '    console.log(`URLs On Current Page: ${urls.length}`);\n' +
+        '    console.log(`Total Unique URLs: ${allUrls.size}`);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // NEXT BUTTON\n' +
+        '    // =====================================\n' +
+        '\n' +
+        `    const nextButton = page.locator("//a[@title='Next']");\n` +
+        '\n' +
+        '    // Check existence\n' +
+        '    const exists = await nextButton.count();\n' +
+        '\n' +
+        '    // Stop if no next page\n' +
+        '    if (exists === 0) {\n' +
+        "      console.log('\\nNo More Pages Found');\n" +
+        '      break;\n' +
+        '    }\n' +
+        '\n' +
+        '    // Check if visible\n' +
+        '    const visible = await nextButton.first().isVisible();\n' +
+        '    if (!visible) {\n' +
+        "      console.log('\\nNext Button Not Visible');\n" +
+        '      break;\n' +
+        '    }\n' +
+        "    console.log('Clicking Next Page...');\n" +
+        '\n' +
+        '    // =====================================\n' +
+        '    // CLICK NEXT\n' +
+        '    // =====================================\n' +
+        '\n' +
+        '    await nextButton.first().click();\n' +
+        '\n' +
+        '    // Wait after click\n' +
+        "    await page.waitForLoadState('networkidle');\n" +
+        '    pageNumber++;\n' +
+        '  }\n' +
+        '\n' +
+        '  // =====================================\n' +
+        '  // SAVE CSV\n' +
+        '  // =====================================\n' +
+        '\n' +
+        "  let csv = 'ProductURL\\n';\n" +
+        '  [...allUrls].forEach(url => {\n' +
+        '    csv += `"${url}"\\n`;\n' +
+        '  });\n' +
+        "  fs.writeFileSync('all_product_urls.csv', csv);\n" +
+        "  console.log('\\n====================================');\n" +
+        '  console.log(`FINAL URL COUNT: ${allUrls.size}`);\n' +
+        "  console.log('CSV SAVED SUCCESSFULLY');\n" +
+        "  console.log('====================================');\n" +
+        '}'
+    },
+    identifier: 'Extract all product URLs from all pages',
+    scope: 'Extract all product URLs from all pages',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\SaintGUrlExtractor.spec.js',
+    vc_filepath: '',
+    location: 'tests\\SaintGUrlExtractor.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:37:42.471Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' firefox SaintGUrlExtractor.spec.js Extract all product URLs from all pages'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:42.595Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  onTestSessionEvent: empty platform for driver=edf25f9c2d7cca43ac5415453f2a309b5676a3cc8d3a4e63487e731a759facca platform={}
+2026-05-20T03:37:42.598Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  onTestSessionEvent: empty platform for driver=ebb209b4c2901395c61e8aef1240b64559d9a4d606a2e201c71ebf1bc3963fcc platform={}
+2026-05-20T03:37:42.617Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.577Z',
+      uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.579Z',
+      uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 5,
+      test_run_uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49'
+    }
+  ]
+} to 19856:0
+2026-05-20T03:37:42.630Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  onTestSessionEvent: empty platform for driver=03a37a034e25e99fb79a3d66b9998ebf9e2fc13591f48a4e699a488c5f20c90c platform={}
+2026-05-20T03:37:42.632Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.582Z',
+      uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.584Z',
+      uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 7,
+      test_run_uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89'
+    }
+  ]
+} to 19856:0
+2026-05-20T03:37:42.653Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.622Z',
+      uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:42.623Z',
+      uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 3,
+      test_run_uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011'
+    }
+  ]
+} to 19856:0
+2026-05-20T03:37:42.654Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+    name: 'invalid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://practice.expandtesting.com/login');\n" +
+        "  await page.locator('#username').type('practice');\n" +
+        "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+        "  await page.locator('#submit-login').click();\n" +
+        "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+        '}'
+    },
+    identifier: 'invalid Login',
+    scope: 'invalid Login',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 97,
+    started_at: '2026-05-20T03:37:42.432Z',
+    finished_at: '2026-05-20T03:37:42.529Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:42.656Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+    name: 'Download images and generate CSV',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  test.setTimeout(0);\n' +
+        "  console.log('\\n===================================');\n" +
+        "  console.log('🚀 SCRIPT STARTED');\n" +
+        "  console.log('===================================\\n');\n" +
+        '  const productUrls = readUrlsFromCSV(CSV_FILE);\n' +
+        '  console.log(`\\n📦 Total Product URLs: ${productUrls.length}`);\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // CSV HEADER\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        "  let csvContent = 'Image ID,Product Name,Product Price,Product URL,Image URL,Product ID,Description,Other Information,Sustainability\\n';\n" +
+        '  console.log(`✅ CSV Header Created`);\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // PRODUCT COUNTER\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  let productCounter = 10269;\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // LOOP PRODUCT URLS\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  for (const productUrl of productUrls) {\n' +
+        "    console.log('\\n===================================');\n" +
+        '    console.log(`🌐 Opening Product URL`);\n' +
+        '    console.log(productUrl);\n' +
+        "    console.log('===================================\\n');\n" +
+        '    try {\n' +
+        '      // ==========================================\n' +
+        '      // OPEN PAGE\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`⏳ Navigating To Page...`);\n' +
+        '      await page.goto(productUrl, {\n' +
+        "        waitUntil: 'domcontentloaded',\n" +
+        '        timeout: 60000\n' +
+        '      });\n' +
+        '      console.log(`✅ Page Loaded`);\n' +
+        '      await page.waitForTimeout(5000);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT NAME\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🔍 Extracting Product Name...`);\n' +
+        "      let productName = '';\n" +
+        '      try {\n' +
+        "        productName = await page.locator('h1, .product-single__title, .product-title').first().textContent();\n" +
+        '        console.log(`✅ Product Name: ${productName}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`❌ Product Name Not Found`);\n' +
+        "        productName = '';\n" +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      console.log(`🔍 Extracting Product Price...`);\n' +
+        "      let productPrice = '';\n" +
+        '      try {\n' +
+        '        // FIRST TRY REGULAR PRICE ONLY\n' +
+        '        // This avoids matching "product__price on-sale"\n' +
+        '\n' +
+        '        productPrice = await page.locator("span.product__price:not(.on-sale)").first().textContent();\n' +
+        '        productPrice = cleanText(productPrice);\n' +
+        '        console.log(`✅ Regular Price Found: ${productPrice}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`⚠️ Regular Price Not Found`);\n' +
+        '        try {\n' +
+        '          // SECOND TRY SALE PRICE\n' +
+        '\n' +
+        '          productPrice = await page.locator("span.product__price.on-sale").first().textContent();\n' +
+        '          productPrice = cleanText(productPrice);\n' +
+        '          console.log(`✅ On Sale Price Found: ${productPrice}`);\n' +
+        '        } catch {\n' +
+        '          console.log(`❌ Product Price Not Found`);\n' +
+        "          productPrice = '';\n" +
+        '        }\n' +
+        '      }\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT ID\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🔍 Extracting Product ID...`);\n' +
+        "      let productId = '';\n" +
+        '      try {\n' +
+        `        productId = await page.locator("[class='product-single__sku']").first().textContent();\n` +
+        '        console.log(`✅ Product ID: ${productId}`);\n' +
+        '      } catch {\n' +
+        '        console.log(`❌ Product ID Not Found`);\n' +
+        "        productId = '';\n" +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // DESCRIPTION\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const description = await getAccordionContent(page, 'Description');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // OTHER INFORMATION\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const otherInformation = await getAccordionContent(page, 'Other Information');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // SUSTAINABILITY\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        "      const sustainability = await getAccordionContent(page, 'Sustainability');\n" +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // PRODUCT HANDLE\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      const productHandle = productCounter.toString();\n' +
+        '      console.log(`🏷️ Product Handle: ${productHandle}`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // IMAGE URLS\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      console.log(`🖼️ Extracting Image URLs...`);\n' +
+        `      const imageUrls = await page.$$eval("[class='product__thumb-item'] img", images => {\n` +
+        '        const unique = new Set();\n' +
+        '        images.forEach(img => {\n' +
+        '          let src = img.src;\n' +
+        '          if (src) {\n' +
+        "            src = src.split('?')[0];\n" +
+        "            if (src.startsWith('//')) {\n" +
+        "              src = 'https:' + src;\n" +
+        '            }\n' +
+        '            unique.add(src);\n' +
+        '          }\n' +
+        '        });\n' +
+        '        return [...unique];\n' +
+        '      });\n' +
+        '      console.log(`✅ Images Found: ${imageUrls.length}`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // NO IMAGES\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      if (imageUrls.length === 0) {\n' +
+        "        console.log('❌ No Images Found');\n" +
+        '        productCounter++;\n' +
+        '        continue;\n' +
+        '      }\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // DOWNLOAD IMAGES\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      let imageIndex = 1;\n' +
+        '      for (const imageUrl of imageUrls) {\n' +
+        '        try {\n' +
+        '          console.log(`\\n⬇️ Processing Image ${imageIndex}`);\n' +
+        "          const extension = path.extname(imageUrl) || '.jpg';\n" +
+        '          const imageName = `${productHandle}_${imageIndex}`;\n' +
+        '          const fileName = `${imageName}${extension}`;\n' +
+        '          const filePath = path.join(IMAGE_FOLDER, fileName);\n' +
+        '          console.log(`📝 Image Name: ${imageName}`);\n' +
+        '          await downloadImage(imageUrl, filePath);\n' +
+        '          console.log(`✅ Downloaded: ${fileName}`);\n' +
+        '\n' +
+        '          // ==========================================\n' +
+        '          // CSV ROW\n' +
+        '          // ==========================================\n' +
+        '\n' +
+        '          csvContent += `"${imageName}","${cleanText(productName)}","${cleanText(productPrice)}","${productUrl}","${imageUrl}","${cleanText(productId)}","${cleanText(description)}","${cleanText(otherInformation)}","${cleanText(sustainability)}"\\n`;\n' +
+        '          console.log(`✅ CSV Row Added`);\n' +
+        '          imageIndex++;\n' +
+        '        } catch (err) {\n' +
+        '          console.log(`❌ Image Download Failed: ${err}`);\n' +
+        '        }\n' +
+        '      }\n' +
+        '      console.log(`\\n✅ Product Completed Successfully`);\n' +
+        '\n' +
+        '      // ==========================================\n' +
+        '      // NEXT PRODUCT COUNTER\n' +
+        '      // ==========================================\n' +
+        '\n' +
+        '      productCounter++;\n' +
+        '    } catch (err) {\n' +
+        '      console.log(`❌ Failed Product: ${productUrl}`);\n' +
+        '      console.log(err);\n' +
+        '    }\n' +
+        '  }\n' +
+        '\n' +
+        '  // ==========================================\n' +
+        '  // SAVE CSV\n' +
+        '  // ==========================================\n' +
+        '\n' +
+        '  console.log(`\\n💾 Saving CSV File...`);\n' +
+        '  fs.writeFileSync(OUTPUT_CSV, csvContent);\n' +
+        "  console.log('\\n===================================');\n" +
+        "  console.log('🎉 ALL IMAGES DOWNLOADED');\n" +
+        '  console.log(`📄 CSV SAVED: ${OUTPUT_CSV}`);\n' +
+        "  console.log('===================================');\n" +
+        '}'
+    },
+    identifier: 'Download images and generate CSV',
+    scope: 'Download images and generate CSV',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+    vc_filepath: '',
+    location: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+    result: 'failed',
+    duration_in_ms: 100,
+    started_at: '2026-05-20T03:37:42.442Z',
+    finished_at: '2026-05-20T03:37:42.542Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' firefox downloadSaintGImagesAndSpecs.spec.js Download images and generate CSV'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:42.664Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+    name: 'Extract all product URLs from all pages',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  page\n' +
+        '}) => {\n' +
+        '  // Increase timeout\n' +
+        '  test.setTimeout(0);\n' +
+        '  const allUrls = new Set();\n' +
+        "  await page.goto('https://www.saintg.in/collections/all', {\n" +
+        "    waitUntil: 'domcontentloaded'\n" +
+        '  });\n' +
+        '  let pageNumber = 1;\n' +
+        '  while (true) {\n' +
+        '    console.log(`\\nScraping Page: ${pageNumber}`);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // WAIT SMALL TIME\n' +
+        '    // =====================================\n' +
+        '\n' +
+        '    await page.waitForTimeout(3000);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // EXTRACT PRODUCT URLS\n' +
+        '    // =====================================\n' +
+        '\n' +
+        `    const urls = await page.$$eval('a[href*="/products/"]', elements => {\n` +
+        '      const unique = new Set();\n' +
+        '      elements.forEach(el => {\n' +
+        '        let href = el.href;\n' +
+        "        if (href && href.includes('/products/')) {\n" +
+        "          href = href.split('?')[0];\n" +
+        '          unique.add(href);\n' +
+        '        }\n' +
+        '      });\n' +
+        '      return [...unique];\n' +
+        '    });\n' +
+        '\n' +
+        '    // Add URLs\n' +
+        '    urls.forEach(url => allUrls.add(url));\n' +
+        '    console.log(`URLs On Current Page: ${urls.length}`);\n' +
+        '    console.log(`Total Unique URLs: ${allUrls.size}`);\n' +
+        '\n' +
+        '    // =====================================\n' +
+        '    // NEXT BUTTON\n' +
+        '    // =====================================\n' +
+        '\n' +
+        `    const nextButton = page.locator("//a[@title='Next']");\n` +
+        '\n' +
+        '    // Check existence\n' +
+        '    const exists = await nextButton.count();\n' +
+        '\n' +
+        '    // Stop if no next page\n' +
+        '    if (exists === 0) {\n' +
+        "      console.log('\\nNo More Pages Found');\n" +
+        '      break;\n' +
+        '    }\n' +
+        '\n' +
+        '    // Check if visible\n' +
+        '    const visible = await nextButton.first().isVisible();\n' +
+        '    if (!visible) {\n' +
+        "      console.log('\\nNext Button Not Visible');\n" +
+        '      break;\n' +
+        '    }\n' +
+        "    console.log('Clicking Next Page...');\n" +
+        '\n' +
+        '    // =====================================\n' +
+        '    // CLICK NEXT\n' +
+        '    // =====================================\n' +
+        '\n' +
+        '    await nextButton.first().click();\n' +
+        '\n' +
+        '    // Wait after click\n' +
+        "    await page.waitForLoadState('networkidle');\n" +
+        '    pageNumber++;\n' +
+        '  }\n' +
+        '\n' +
+        '  // =====================================\n' +
+        '  // SAVE CSV\n' +
+        '  // =====================================\n' +
+        '\n' +
+        "  let csv = 'ProductURL\\n';\n" +
+        '  [...allUrls].forEach(url => {\n' +
+        '    csv += `"${url}"\\n`;\n' +
+        '  });\n' +
+        "  fs.writeFileSync('all_product_urls.csv', csv);\n" +
+        "  console.log('\\n====================================');\n" +
+        '  console.log(`FINAL URL COUNT: ${allUrls.size}`);\n' +
+        "  console.log('CSV SAVED SUCCESSFULLY');\n" +
+        "  console.log('====================================');\n" +
+        '}'
+    },
+    identifier: 'Extract all product URLs from all pages',
+    scope: 'Extract all product URLs from all pages',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\SaintGUrlExtractor.spec.js',
+    vc_filepath: '',
+    location: 'tests\\SaintGUrlExtractor.spec.js',
+    result: 'failed',
+    duration_in_ms: 104,
+    started_at: '2026-05-20T03:37:42.471Z',
+    finished_at: '2026-05-20T03:37:42.575Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: {
+      rerun_name: ' firefox SaintGUrlExtractor.spec.js Extract all product URLs from all pages'
+    },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:44.005Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+      name: 'invalid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          "  await page.goto('https://practice.expandtesting.com/login');\n" +
+          "  await page.locator('#username').type('practice');\n" +
+          "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+          "  await page.locator('#submit-login').click();\n" +
+          "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+          '}'
+      },
+      identifier: 'invalid Login',
+      scope: 'invalid Login',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:37:42.432Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+      name: 'Download images and generate CSV',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  page\n' +
+          '}) => {\n' +
+          '  test.setTimeout(0);\n' +
+          "  console.log('\\n===================================');\n" +
+          "  console.log('🚀 SCRIPT STARTED');\n" +
+          "  console.log('===================================\\n');\n" +
+          '  const productUrls = readUrlsFromCSV(CSV_FILE);\n' +
+          '  console.log(`\\n📦 Total Product URLs: ${productUrls.length}`);\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // CSV HEADER\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          "  let csvContent = 'Image ID,Product Name,Product Price,Product URL,Image URL,Product ID,Description,Other Information,Sustainability\\n';\n" +
+          '  console.log(`✅ CSV Header Created`);\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // PRODUCT COUNTER\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  let productCounter = 10269;\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // LOOP PRODUCT URLS\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  for (const productUrl of productUrls) {\n' +
+          "    console.log('\\n===================================');\n" +
+          '    console.log(`🌐 Opening Product URL`);\n' +
+          '    console.log(productUrl);\n' +
+          "    console.log('===================================\\n');\n" +
+          '    try {\n' +
+          '      // ==========================================\n' +
+          '      // OPEN PAGE\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`⏳ Navigating To Page...`);\n' +
+          '      await page.goto(productUrl, {\n' +
+          "        waitUntil: 'domcontentloaded',\n" +
+          '        timeout: 60000\n' +
+          '      });\n' +
+          '      console.log(`✅ Page Loaded`);\n' +
+          '      await page.waitForTimeout(5000);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT NAME\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🔍 Extracting Product Name...`);\n' +
+          "      let productName = '';\n" +
+          '      try {\n' +
+          "        productName = await page.locator('h1, .product-single__title, .product-title').first().textContent();\n" +
+          '        console.log(`✅ Product Name: ${productName}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`❌ Product Name Not Found`);\n' +
+          "        productName = '';\n" +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      console.log(`🔍 Extracting Product Price...`);\n' +
+          "      let productPrice = '';\n" +
+          '      try {\n' +
+          '        // FIRST TRY REGULAR PRICE ONLY\n' +
+          '        // This avoids matching "product__price on-sale"\n' +
+          '\n' +
+          '        productPrice = await page.locator("span.product__price:not(.on-sale)").first().textContent();\n' +
+          '        productPrice = cleanText(productPrice);\n' +
+          '        console.log(`✅ Regular Price Found: ${productPrice}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`⚠️ Regular Price Not Found`);\n' +
+          '        try {\n' +
+          '          // SECOND TRY SALE PRICE\n' +
+          '\n' +
+          '          productPrice = await page.locator("span.product__price.on-sale").first().textContent();\n' +
+          '          productPrice = cleanText(productPrice);\n' +
+          '          console.log(`✅ On Sale Price Found: ${productPrice}`);\n' +
+          '        } catch {\n' +
+          '          console.log(`❌ Product Price Not Found`);\n' +
+          "          productPrice = '';\n" +
+          '        }\n' +
+          '      }\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT ID\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🔍 Extracting Product ID...`);\n' +
+          "      let productId = '';\n" +
+          '      try {\n' +
+          `        productId = await page.locator("[class='product-single__sku']").first().textContent();\n` +
+          '        console.log(`✅ Product ID: ${productId}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`❌ Product ID Not Found`);\n' +
+          "        productId = '';\n" +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // DESCRIPTION\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const description = await getAccordionContent(page, 'Description');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // OTHER INFORMATION\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const otherInformation = await getAccordionContent(page, 'Other Information');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // SUSTAINABILITY\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const sustainability = await getAccordionContent(page, 'Sustainability');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT HANDLE\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      const productHandle = productCounter.toString();\n' +
+          '      console.log(`🏷️ Product Handle: ${productHandle}`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // IMAGE URLS\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🖼️ Extracting Image URLs...`);\n' +
+          `      const imageUrls = await page.$$eval("[class='product__thumb-item'] img", images => {\n` +
+          '        const unique = new Set();\n' +
+          '        images.forEach(img => {\n' +
+          '          let src = img.src;\n' +
+          '          if (src) {\n' +
+          "            src = src.split('?')[0];\n" +
+          "            if (src.startsWith('//')) {\n" +
+          "              src = 'https:' + src;\n" +
+          '            }\n' +
+          '            unique.add(src);\n' +
+          '          }\n' +
+          '        });\n' +
+          '        return [...unique];\n' +
+          '      });\n' +
+          '      console.log(`✅ Images Found: ${imageUrls.length}`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // NO IMAGES\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      if (imageUrls.length === 0) {\n' +
+          "        console.log('❌ No Images Found');\n" +
+          '        productCounter++;\n' +
+          '        continue;\n' +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // DOWNLOAD IMAGES\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      let imageIndex = 1;\n' +
+          '      for (const imageUrl of imageUrls) {\n' +
+          '        try {\n' +
+          '          console.log(`\\n⬇️ Processing Image ${imageIndex}`);\n' +
+          "          const extension = path.extname(imageUrl) || '.jpg';\n" +
+          '          const imageName = `${productHandle}_${imageIndex}`;\n' +
+          '          const fileName = `${imageName}${extension}`;\n' +
+          '          const filePath = path.join(IMAGE_FOLDER, fileName);\n' +
+          '          console.log(`📝 Image Name: ${imageName}`);\n' +
+          '          await downloadImage(imageUrl, filePath);\n' +
+          '          console.log(`✅ Downloaded: ${fileName}`);\n' +
+          '\n' +
+          '          // ==========================================\n' +
+          '          // CSV ROW\n' +
+          '          // ==========================================\n' +
+          '\n' +
+          '          csvContent += `"${imageName}","${cleanText(productName)}","${cleanText(productPrice)}","${productUrl}","${imageUrl}","${cleanText(productId)}","${cleanText(description)}","${cleanText(otherInformation)}","${cleanText(sustainability)}"\\n`;\n' +
+          '          console.log(`✅ CSV Row Added`);\n' +
+          '          imageIndex++;\n' +
+          '        } catch (err) {\n' +
+          '          console.log(`❌ Image Download Failed: ${err}`);\n' +
+          '        }\n' +
+          '      }\n' +
+          '      console.log(`\\n✅ Product Completed Successfully`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // NEXT PRODUCT COUNTER\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      productCounter++;\n' +
+          '    } catch (err) {\n' +
+          '      console.log(`❌ Failed Product: ${productUrl}`);\n' +
+          '      console.log(err);\n' +
+          '    }\n' +
+          '  }\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // SAVE CSV\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  console.log(`\\n💾 Saving CSV File...`);\n' +
+          '  fs.writeFileSync(OUTPUT_CSV, csvContent);\n' +
+          "  console.log('\\n===================================');\n" +
+          "  console.log('🎉 ALL IMAGES DOWNLOADED');\n" +
+          '  console.log(`📄 CSV SAVED: ${OUTPUT_CSV}`);\n' +
+          "  console.log('===================================');\n" +
+          '}'
+      },
+      identifier: 'Download images and generate CSV',
+      scope: 'Download images and generate CSV',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+      vc_filepath: '',
+      location: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:37:42.442Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: {
+        rerun_name: ' firefox downloadSaintGImagesAndSpecs.spec.js Download images and generate CSV'
+      },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+      name: 'Extract all product URLs from all pages',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  page\n' +
+          '}) => {\n' +
+          '  // Increase timeout\n' +
+          '  test.setTimeout(0);\n' +
+          '  const allUrls = new Set();\n' +
+          "  await page.goto('https://www.saintg.in/collections/all', {\n" +
+          "    waitUntil: 'domcontentloaded'\n" +
+          '  });\n' +
+          '  let pageNumber = 1;\n' +
+          '  while (true) {\n' +
+          '    console.log(`\\nScraping Page: ${pageNumber}`);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // WAIT SMALL TIME\n' +
+          '    // =====================================\n' +
+          '\n' +
+          '    await page.waitForTimeout(3000);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // EXTRACT PRODUCT URLS\n' +
+          '    // =====================================\n' +
+          '\n' +
+          `    const urls = await page.$$eval('a[href*="/products/"]', elements => {\n` +
+          '      const unique = new Set();\n' +
+          '      elements.forEach(el => {\n' +
+          '        let href = el.href;\n' +
+          "        if (href && href.includes('/products/')) {\n" +
+          "          href = href.split('?')[0];\n" +
+          '          unique.add(href);\n' +
+          '        }\n' +
+          '      });\n' +
+          '      return [...unique];\n' +
+          '    });\n' +
+          '\n' +
+          '    // Add URLs\n' +
+          '    urls.forEach(url => allUrls.add(url));\n' +
+          '    console.log(`URLs On Current Page: ${urls.length}`);\n' +
+          '    console.log(`Total Unique URLs: ${allUrls.size}`);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // NEXT BUTTON\n' +
+          '    // =====================================\n' +
+          '\n' +
+          `    const nextButton = page.locator("//a[@title='Next']");\n` +
+          '\n' +
+          '    // Check existence\n' +
+          '    const exists = await nextButton.count();\n' +
+          '\n' +
+          '    // Stop if no next page\n' +
+          '    if (exists === 0) {\n' +
+          "      console.log('\\nNo More Pages Found');\n" +
+          '      break;\n' +
+          '    }\n' +
+          '\n' +
+          '    // Check if visible\n' +
+          '    const visible = await nextButton.first().isVisible();\n' +
+          '    if (!visible) {\n' +
+          "      console.log('\\nNext Button Not Visible');\n" +
+          '      break;\n' +
+          '    }\n' +
+          "    console.log('Clicking Next Page...');\n" +
+          '\n' +
+          '    // =====================================\n' +
+          '    // CLICK NEXT\n' +
+          '    // =====================================\n' +
+          '\n' +
+          '    await nextButton.first().click();\n' +
+          '\n' +
+          '    // Wait after click\n' +
+          "    await page.waitForLoadState('networkidle');\n" +
+          '    pageNumber++;\n' +
+          '  }\n' +
+          '\n' +
+          '  // =====================================\n' +
+          '  // SAVE CSV\n' +
+          '  // =====================================\n' +
+          '\n' +
+          "  let csv = 'ProductURL\\n';\n" +
+          '  [...allUrls].forEach(url => {\n' +
+          '    csv += `"${url}"\\n`;\n' +
+          '  });\n' +
+          "  fs.writeFileSync('all_product_urls.csv', csv);\n" +
+          "  console.log('\\n====================================');\n" +
+          '  console.log(`FINAL URL COUNT: ${allUrls.size}`);\n' +
+          "  console.log('CSV SAVED SUCCESSFULLY');\n" +
+          "  console.log('====================================');\n" +
+          '}'
+      },
+      identifier: 'Extract all product URLs from all pages',
+      scope: 'Extract all product URLs from all pages',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\SaintGUrlExtractor.spec.js',
+      vc_filepath: '',
+      location: 'tests\\SaintGUrlExtractor.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:37:42.471Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: {
+        rerun_name: ' firefox SaintGUrlExtractor.spec.js Extract all product URLs from all pages'
+      },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.577Z',
+        uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.579Z',
+        uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 5,
+        test_run_uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49'
+      }
+    ]
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.582Z',
+        uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.584Z',
+        uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 7,
+        test_run_uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89'
+      }
+    ]
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.622Z',
+        uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:42.623Z',
+        uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 3,
+        test_run_uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011'
+      }
+    ]
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: 'fc237a66-6301-45cd-b2d3-8f58a660cc49',
+      name: 'invalid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          "  await page.goto('https://practice.expandtesting.com/login');\n" +
+          "  await page.locator('#username').type('practice');\n" +
+          "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+          "  await page.locator('#submit-login').click();\n" +
+          "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+          '}'
+      },
+      identifier: 'invalid Login',
+      scope: 'invalid Login',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'failed',
+      duration_in_ms: 97,
+      started_at: '2026-05-20T03:37:42.432Z',
+      finished_at: '2026-05-20T03:37:42.529Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: 'a6d6dce0-3e97-4fa5-8b47-63d65b504f89',
+      name: 'Download images and generate CSV',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  page\n' +
+          '}) => {\n' +
+          '  test.setTimeout(0);\n' +
+          "  console.log('\\n===================================');\n" +
+          "  console.log('🚀 SCRIPT STARTED');\n" +
+          "  console.log('===================================\\n');\n" +
+          '  const productUrls = readUrlsFromCSV(CSV_FILE);\n' +
+          '  console.log(`\\n📦 Total Product URLs: ${productUrls.length}`);\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // CSV HEADER\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          "  let csvContent = 'Image ID,Product Name,Product Price,Product URL,Image URL,Product ID,Description,Other Information,Sustainability\\n';\n" +
+          '  console.log(`✅ CSV Header Created`);\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // PRODUCT COUNTER\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  let productCounter = 10269;\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // LOOP PRODUCT URLS\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  for (const productUrl of productUrls) {\n' +
+          "    console.log('\\n===================================');\n" +
+          '    console.log(`🌐 Opening Product URL`);\n' +
+          '    console.log(productUrl);\n' +
+          "    console.log('===================================\\n');\n" +
+          '    try {\n' +
+          '      // ==========================================\n' +
+          '      // OPEN PAGE\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`⏳ Navigating To Page...`);\n' +
+          '      await page.goto(productUrl, {\n' +
+          "        waitUntil: 'domcontentloaded',\n" +
+          '        timeout: 60000\n' +
+          '      });\n' +
+          '      console.log(`✅ Page Loaded`);\n' +
+          '      await page.waitForTimeout(5000);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT NAME\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🔍 Extracting Product Name...`);\n' +
+          "      let productName = '';\n" +
+          '      try {\n' +
+          "        productName = await page.locator('h1, .product-single__title, .product-title').first().textContent();\n" +
+          '        console.log(`✅ Product Name: ${productName}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`❌ Product Name Not Found`);\n' +
+          "        productName = '';\n" +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      console.log(`🔍 Extracting Product Price...`);\n' +
+          "      let productPrice = '';\n" +
+          '      try {\n' +
+          '        // FIRST TRY REGULAR PRICE ONLY\n' +
+          '        // This avoids matching "product__price on-sale"\n' +
+          '\n' +
+          '        productPrice = await page.locator("span.product__price:not(.on-sale)").first().textContent();\n' +
+          '        productPrice = cleanText(productPrice);\n' +
+          '        console.log(`✅ Regular Price Found: ${productPrice}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`⚠️ Regular Price Not Found`);\n' +
+          '        try {\n' +
+          '          // SECOND TRY SALE PRICE\n' +
+          '\n' +
+          '          productPrice = await page.locator("span.product__price.on-sale").first().textContent();\n' +
+          '          productPrice = cleanText(productPrice);\n' +
+          '          console.log(`✅ On Sale Price Found: ${productPrice}`);\n' +
+          '        } catch {\n' +
+          '          console.log(`❌ Product Price Not Found`);\n' +
+          "          productPrice = '';\n" +
+          '        }\n' +
+          '      }\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT ID\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🔍 Extracting Product ID...`);\n' +
+          "      let productId = '';\n" +
+          '      try {\n' +
+          `        productId = await page.locator("[class='product-single__sku']").first().textContent();\n` +
+          '        console.log(`✅ Product ID: ${productId}`);\n' +
+          '      } catch {\n' +
+          '        console.log(`❌ Product ID Not Found`);\n' +
+          "        productId = '';\n" +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // DESCRIPTION\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const description = await getAccordionContent(page, 'Description');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // OTHER INFORMATION\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const otherInformation = await getAccordionContent(page, 'Other Information');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // SUSTAINABILITY\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          "      const sustainability = await getAccordionContent(page, 'Sustainability');\n" +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // PRODUCT HANDLE\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      const productHandle = productCounter.toString();\n' +
+          '      console.log(`🏷️ Product Handle: ${productHandle}`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // IMAGE URLS\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      console.log(`🖼️ Extracting Image URLs...`);\n' +
+          `      const imageUrls = await page.$$eval("[class='product__thumb-item'] img", images => {\n` +
+          '        const unique = new Set();\n' +
+          '        images.forEach(img => {\n' +
+          '          let src = img.src;\n' +
+          '          if (src) {\n' +
+          "            src = src.split('?')[0];\n" +
+          "            if (src.startsWith('//')) {\n" +
+          "              src = 'https:' + src;\n" +
+          '            }\n' +
+          '            unique.add(src);\n' +
+          '          }\n' +
+          '        });\n' +
+          '        return [...unique];\n' +
+          '      });\n' +
+          '      console.log(`✅ Images Found: ${imageUrls.length}`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // NO IMAGES\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      if (imageUrls.length === 0) {\n' +
+          "        console.log('❌ No Images Found');\n" +
+          '        productCounter++;\n' +
+          '        continue;\n' +
+          '      }\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // DOWNLOAD IMAGES\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      let imageIndex = 1;\n' +
+          '      for (const imageUrl of imageUrls) {\n' +
+          '        try {\n' +
+          '          console.log(`\\n⬇️ Processing Image ${imageIndex}`);\n' +
+          "          const extension = path.extname(imageUrl) || '.jpg';\n" +
+          '          const imageName = `${productHandle}_${imageIndex}`;\n' +
+          '          const fileName = `${imageName}${extension}`;\n' +
+          '          const filePath = path.join(IMAGE_FOLDER, fileName);\n' +
+          '          console.log(`📝 Image Name: ${imageName}`);\n' +
+          '          await downloadImage(imageUrl, filePath);\n' +
+          '          console.log(`✅ Downloaded: ${fileName}`);\n' +
+          '\n' +
+          '          // ==========================================\n' +
+          '          // CSV ROW\n' +
+          '          // ==========================================\n' +
+          '\n' +
+          '          csvContent += `"${imageName}","${cleanText(productName)}","${cleanText(productPrice)}","${productUrl}","${imageUrl}","${cleanText(productId)}","${cleanText(description)}","${cleanText(otherInformation)}","${cleanText(sustainability)}"\\n`;\n' +
+          '          console.log(`✅ CSV Row Added`);\n' +
+          '          imageIndex++;\n' +
+          '        } catch (err) {\n' +
+          '          console.log(`❌ Image Download Failed: ${err}`);\n' +
+          '        }\n' +
+          '      }\n' +
+          '      console.log(`\\n✅ Product Completed Successfully`);\n' +
+          '\n' +
+          '      // ==========================================\n' +
+          '      // NEXT PRODUCT COUNTER\n' +
+          '      // ==========================================\n' +
+          '\n' +
+          '      productCounter++;\n' +
+          '    } catch (err) {\n' +
+          '      console.log(`❌ Failed Product: ${productUrl}`);\n' +
+          '      console.log(err);\n' +
+          '    }\n' +
+          '  }\n' +
+          '\n' +
+          '  // ==========================================\n' +
+          '  // SAVE CSV\n' +
+          '  // ==========================================\n' +
+          '\n' +
+          '  console.log(`\\n💾 Saving CSV File...`);\n' +
+          '  fs.writeFileSync(OUTPUT_CSV, csvContent);\n' +
+          "  console.log('\\n===================================');\n" +
+          "  console.log('🎉 ALL IMAGES DOWNLOADED');\n" +
+          '  console.log(`📄 CSV SAVED: ${OUTPUT_CSV}`);\n' +
+          "  console.log('===================================');\n" +
+          '}'
+      },
+      identifier: 'Download images and generate CSV',
+      scope: 'Download images and generate CSV',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+      vc_filepath: '',
+      location: 'tests\\downloadSaintGImagesAndSpecs.spec.js',
+      result: 'failed',
+      duration_in_ms: 100,
+      started_at: '2026-05-20T03:37:42.442Z',
+      finished_at: '2026-05-20T03:37:42.542Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: {
+        rerun_name: ' firefox downloadSaintGImagesAndSpecs.spec.js Download images and generate CSV'
+      },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '371b382f-cb16-4d9c-bdee-360f8bf62011',
+      name: 'Extract all product URLs from all pages',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  page\n' +
+          '}) => {\n' +
+          '  // Increase timeout\n' +
+          '  test.setTimeout(0);\n' +
+          '  const allUrls = new Set();\n' +
+          "  await page.goto('https://www.saintg.in/collections/all', {\n" +
+          "    waitUntil: 'domcontentloaded'\n" +
+          '  });\n' +
+          '  let pageNumber = 1;\n' +
+          '  while (true) {\n' +
+          '    console.log(`\\nScraping Page: ${pageNumber}`);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // WAIT SMALL TIME\n' +
+          '    // =====================================\n' +
+          '\n' +
+          '    await page.waitForTimeout(3000);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // EXTRACT PRODUCT URLS\n' +
+          '    // =====================================\n' +
+          '\n' +
+          `    const urls = await page.$$eval('a[href*="/products/"]', elements => {\n` +
+          '      const unique = new Set();\n' +
+          '      elements.forEach(el => {\n' +
+          '        let href = el.href;\n' +
+          "        if (href && href.includes('/products/')) {\n" +
+          "          href = href.split('?')[0];\n" +
+          '          unique.add(href);\n' +
+          '        }\n' +
+          '      });\n' +
+          '      return [...unique];\n' +
+          '    });\n' +
+          '\n' +
+          '    // Add URLs\n' +
+          '    urls.forEach(url => allUrls.add(url));\n' +
+          '    console.log(`URLs On Current Page: ${urls.length}`);\n' +
+          '    console.log(`Total Unique URLs: ${allUrls.size}`);\n' +
+          '\n' +
+          '    // =====================================\n' +
+          '    // NEXT BUTTON\n' +
+          '    // =====================================\n' +
+          '\n' +
+          `    const nextButton = page.locator("//a[@title='Next']");\n` +
+          '\n' +
+          '    // Check existence\n' +
+          '    const exists = await nextButton.count();\n' +
+          '\n' +
+          '    // Stop if no next page\n' +
+          '    if (exists === 0) {\n' +
+          "      console.log('\\nNo More Pages Found');\n" +
+          '      break;\n' +
+          '    }\n' +
+          '\n' +
+          '    // Check if visible\n' +
+          '    const visible = await nextButton.first().isVisible();\n' +
+          '    if (!visible) {\n' +
+          "      console.log('\\nNext Button Not Visible');\n" +
+          '      break;\n' +
+          '    }\n' +
+          "    console.log('Clicking Next Page...');\n" +
+          '\n' +
+          '    // =====================================\n' +
+          '    // CLICK NEXT\n' +
+          '    // =====================================\n' +
+          '\n' +
+          '    await nextButton.first().click();\n' +
+          '\n' +
+          '    // Wait after click\n' +
+          "    await page.waitForLoadState('networkidle');\n" +
+          '    pageNumber++;\n' +
+          '  }\n' +
+          '\n' +
+          '  // =====================================\n' +
+          '  // SAVE CSV\n' +
+          '  // =====================================\n' +
+          '\n' +
+          "  let csv = 'ProductURL\\n';\n" +
+          '  [...allUrls].forEach(url => {\n' +
+          '    csv += `"${url}"\\n`;\n' +
+          '  });\n' +
+          "  fs.writeFileSync('all_product_urls.csv', csv);\n" +
+          "  console.log('\\n====================================');\n" +
+          '  console.log(`FINAL URL COUNT: ${allUrls.size}`);\n' +
+          "  console.log('CSV SAVED SUCCESSFULLY');\n" +
+          "  console.log('====================================');\n" +
+          '}'
+      },
+      identifier: 'Extract all product URLs from all pages',
+      scope: 'Extract all product URLs from all pages',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\SaintGUrlExtractor.spec.js',
+      vc_filepath: '',
+      location: 'tests\\SaintGUrlExtractor.spec.js',
+      result: 'failed',
+      duration_in_ms: 104,
+      started_at: '2026-05-20T03:37:42.471Z',
+      finished_at: '2026-05-20T03:37:42.575Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: {
+        rerun_name: ' firefox SaintGUrlExtractor.spec.js Extract all product URLs from all pages'
+      },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  }
+] to 19856:0
+2026-05-20T03:37:44.007Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:37:44.676Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+    name: 'valid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        `  const username = page.locator("[name='user-name']");\n` +
+        `  const password = page.locator("[name='password']");\n` +
+        `  const submitButton = page.locator("input[type='submit']");\n` +
+        "  await page.goto('https://www.saucedemo.com/');\n" +
+        "  await username.type('standard_user');\n" +
+        "  await password.type('secret_sauce');\n" +
+        '  await submitButton.click();\n' +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+        `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+        "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+        "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+        '\n' +
+        "  await page.locator('.shopping_cart_link').click();\n" +
+        `  await page.locator("[name='checkout']").click();\n` +
+        `  await page.locator("[name='firstName']").type('John');\n` +
+        `  await page.locator("[name='lastName']").type('Doe');\n` +
+        `  await page.locator("[name='postalCode']").type('12345');\n` +
+        `  await page.locator("[name='continue']").click();\n` +
+        '  console.log("clciked on continue button");\n' +
+        `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+        '  console.log("Total price is correct");\n' +
+        `  await page.locator("[name='finish']").click();\n` +
+        '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+        '  console.log("Order is completed successfully");\n' +
+        '}'
+    },
+    identifier: 'valid Login',
+    scope: 'valid Login',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:37:44.666Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:44.779Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  onTestSessionEvent: empty platform for driver=5bfd6d2e01bd244cf16c3e76547e6b9841b473ade96ac284f1f0b7a510db0acf platform={}
+2026-05-20T03:37:44.786Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:44.769Z',
+      uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:44.770Z',
+      uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 3,
+      test_run_uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42'
+    }
+  ]
+} to 19856:0
+2026-05-20T03:37:44.793Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+    name: 'valid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        `  const username = page.locator("[name='user-name']");\n` +
+        `  const password = page.locator("[name='password']");\n` +
+        `  const submitButton = page.locator("input[type='submit']");\n` +
+        "  await page.goto('https://www.saucedemo.com/');\n" +
+        "  await username.type('standard_user');\n" +
+        "  await password.type('secret_sauce');\n" +
+        '  await submitButton.click();\n' +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+        `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+        "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+        "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+        '\n' +
+        "  await page.locator('.shopping_cart_link').click();\n" +
+        `  await page.locator("[name='checkout']").click();\n` +
+        `  await page.locator("[name='firstName']").type('John');\n` +
+        `  await page.locator("[name='lastName']").type('Doe');\n` +
+        `  await page.locator("[name='postalCode']").type('12345');\n` +
+        `  await page.locator("[name='continue']").click();\n` +
+        '  console.log("clciked on continue button");\n' +
+        `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+        '  console.log("Total price is correct");\n' +
+        `  await page.locator("[name='finish']").click();\n` +
+        '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+        '  console.log("Order is completed successfully");\n' +
+        '}'
+    },
+    identifier: 'valid Login',
+    scope: 'valid Login',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 71,
+    started_at: '2026-05-20T03:37:44.666Z',
+    finished_at: '2026-05-20T03:37:44.737Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:46.000Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+      name: 'valid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          `  const username = page.locator("[name='user-name']");\n` +
+          `  const password = page.locator("[name='password']");\n` +
+          `  const submitButton = page.locator("input[type='submit']");\n` +
+          "  await page.goto('https://www.saucedemo.com/');\n" +
+          "  await username.type('standard_user');\n" +
+          "  await password.type('secret_sauce');\n" +
+          '  await submitButton.click();\n' +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+          `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+          "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+          "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+          '\n' +
+          "  await page.locator('.shopping_cart_link').click();\n" +
+          `  await page.locator("[name='checkout']").click();\n` +
+          `  await page.locator("[name='firstName']").type('John');\n` +
+          `  await page.locator("[name='lastName']").type('Doe');\n` +
+          `  await page.locator("[name='postalCode']").type('12345');\n` +
+          `  await page.locator("[name='continue']").click();\n` +
+          '  console.log("clciked on continue button");\n' +
+          `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+          '  console.log("Total price is correct");\n' +
+          `  await page.locator("[name='finish']").click();\n` +
+          '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+          '  console.log("Order is completed successfully");\n' +
+          '}'
+      },
+      identifier: 'valid Login',
+      scope: 'valid Login',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:37:44.666Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:44.769Z',
+        uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:37:44.770Z',
+        uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 3,
+        test_run_uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42'
+      }
+    ]
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '74e422cb-fef5-4a00-b2c5-f0ed8048fa42',
+      name: 'valid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          `  const username = page.locator("[name='user-name']");\n` +
+          `  const password = page.locator("[name='password']");\n` +
+          `  const submitButton = page.locator("input[type='submit']");\n` +
+          "  await page.goto('https://www.saucedemo.com/');\n" +
+          "  await username.type('standard_user');\n" +
+          "  await password.type('secret_sauce');\n" +
+          '  await submitButton.click();\n' +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+          `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+          "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+          "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+          '\n' +
+          "  await page.locator('.shopping_cart_link').click();\n" +
+          `  await page.locator("[name='checkout']").click();\n` +
+          `  await page.locator("[name='firstName']").type('John');\n` +
+          `  await page.locator("[name='lastName']").type('Doe');\n` +
+          `  await page.locator("[name='postalCode']").type('12345');\n` +
+          `  await page.locator("[name='continue']").click();\n` +
+          '  console.log("clciked on continue button");\n' +
+          `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+          '  console.log("Total price is correct");\n' +
+          `  await page.locator("[name='finish']").click();\n` +
+          '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+          '  console.log("Order is completed successfully");\n' +
+          '}'
+      },
+      identifier: 'valid Login',
+      scope: 'valid Login',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'failed',
+      duration_in_ms: 71,
+      started_at: '2026-05-20T03:37:44.666Z',
+      finished_at: '2026-05-20T03:37:44.737Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  }
+] to 19856:0
+2026-05-20T03:37:46.001Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:37:46.656Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+    name: '@Web client App Login ',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        "  const email = 'mukeshbalodi5@gmail.com';\n" +
+        "  const password = 'Hello@123';\n" +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+        "  await page.locator('#userEmail').type(email);\n" +
+        "  await page.locator('#userPassword').type(password);\n" +
+        `  await page.locator("[value='Login']").click();\n` +
+        `  await expect(page).toHaveTitle("Let's Shop");\n` +
+        `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+        `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'ORDERS'\n" +
+        '  }).hover();\n' +
+        '  console.log("hovered on Cart icon");\n' +
+        "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+        '  console.log("Clicked on View button");\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).check();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+        '  }\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+        '  }\n' +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'orders'\n" +
+        '  }).click();\n' +
+        '  console.log("Clicked on Orders button");\n' +
+        '  //await page.waitForTimeout(5000);\n' +
+        '}'
+    },
+    identifier: '@Web client App Login ',
+    scope: '@Web client App Login ',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:37:46.646Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [ 'Web' ],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js @Web client App Login ' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:46.758Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  onTestSessionEvent: empty platform for driver=0affbf4e98b06d89cfdef3e58b0bb5a73797892348ed4110e3f93e1fc40664f4 platform={}
+2026-05-20T03:37:46.767Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:46.750Z',
+      uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:37:46.751Z',
+      uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 2,
+      test_run_uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e'
+    }
+  ]
+} to 19856:0
+2026-05-20T03:37:46.773Z CLI info [testhub:request-queue-handler]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: 'ec76873f-0b43-49eb-a76e-0b076742b31e',
+    name: '@Web client App Login ',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        "  const email = 'mukeshbalodi5@gmail.com';\n" +
+        "  const password = 'Hello@123';\n" +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+        "  await page.locator('#userEmail').type(email);\n" +
+        "  await page.locator('#userPassword').type(password);\n" +
+        `  await page.locator("[value='Login']").click();\n` +
+        `  await expect(page).toHaveTitle("Let's Shop");\n` +
+        `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+        `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'ORDERS'\n" +
+        '  }).hover();\n' +
+        '  console.log("hovered on Cart icon");\n' +
+        "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+        '  console.log("Clicked on View button");\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).check();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+        '  }\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+        '  }\n' +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'orders'\n" +
+        '  }).click();\n' +
+        '  console.log("Clicked on Orders button");\n' +
+        '  //await page.waitForTimeout(5000);\n' +
+        '}'
+    },
+    identifier: '@Web client App Login ',
+    scope: '@Web client App Login ',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 65,
+    started_at: '2026-05-20T03:37:46.646Z',
+    finished_at: '2026-05-20T03:37:46.711Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [ 'Web' ],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js @Web client App Login ' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 19856:0
+2026-05-20T03:37:46.904Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-20T03:37:46.910Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:37:47.860Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-20T03:37:48.899Z CLI info [testhub:module]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  stopBuild: ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y request={"finished_at":"2026-05-20T03:37:46.904Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-05-20T03:37:48.901Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-20T03:37:49.193Z CLI info [TEST REPORTING AND ANALYTICS:module]  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  Visit https://automation.browserstack.com/builds/ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y to view build report, insights, and many more debugging information all at one place!
+2026-05-20T03:37:49.262Z CLI info  [ivyhvsmec1ltkhr5v2lfhl1gp1cry5qaa9cpnf3y]  [b799dc50-32c2-4790-bce3-338ae36a7fc1]  [PRODUCTION] Making POST request to https://eds.browserstack.com
+2026-05-20T03:49:14.546Z CLI info [main]    Server listening on port: 5400
+2026-05-20T03:49:14.590Z CLI info    Config : {"version":1,"browserstack":{"userName":"env.BROWSERSTACK_USERNAME","accessKey":"env.BROWSERSTACK_ACCESS_KEY","projectName":"SaintGPlaywrightScrapper","buildName":"Playwright Build","local":true,"video":true,"networkLogs":true,"playwright":{"testDir":"tests","browsers":["chromium","firefox","webkit"],"testMatch":["**/*.spec.ts"],"timeout":300000}}}
+2026-05-20T03:49:14.591Z CLI info    Should start debug utility: undefined
+2026-05-20T03:49:14.592Z CLI info [testhub:module]   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Starting testhub from 22876:0
+2026-05-20T03:49:14.593Z CLI info   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://sdk.browserstack.com
+2026-05-20T03:49:14.595Z CLI info   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making GET request to https://hub.browserstack.com
+2026-05-20T03:49:14.796Z CLI info   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making GET request to https://hub-aps.browserstack.com
+2026-05-20T03:49:14.796Z CLI info   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making GET request to https://hub-euw.browserstack.com
+2026-05-20T03:49:14.797Z CLI info   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making GET request to https://hub-apse.browserstack.com
+2026-05-20T03:49:15.472Z CLI info [testhub:module]   [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  startBuild: response=hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt
+2026-05-20T03:49:15.474Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-20T03:49:21.071Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+    name: 'invalid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://practice.expandtesting.com/login');\n" +
+        "  await page.locator('#username').type('practice');\n" +
+        "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+        "  await page.locator('#submit-login').click();\n" +
+        "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+        '}'
+    },
+    identifier: 'invalid Login',
+    scope: 'invalid Login',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:49:21.041Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:21.148Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  onTestSessionEvent: empty platform for driver=41a5b3e7b19396c6485f5e6e2a98410e03a03482de3f51cce81c8825bce8ec8c platform={}
+2026-05-20T03:49:21.166Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:21.136Z',
+      uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:21.137Z',
+      uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 2,
+      test_run_uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef'
+    }
+  ]
+} to 22876:0
+2026-05-20T03:49:21.174Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+    name: 'invalid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://practice.expandtesting.com/login');\n" +
+        "  await page.locator('#username').type('practice');\n" +
+        "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+        "  await page.locator('#submit-login').click();\n" +
+        "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+        '}'
+    },
+    identifier: 'invalid Login',
+    scope: 'invalid Login',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 64,
+    started_at: '2026-05-20T03:49:21.041Z',
+    finished_at: '2026-05-20T03:49:21.105Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:21.504Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+      name: 'invalid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          "  await page.goto('https://practice.expandtesting.com/login');\n" +
+          "  await page.locator('#username').type('practice');\n" +
+          "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+          "  await page.locator('#submit-login').click();\n" +
+          "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+          '}'
+      },
+      identifier: 'invalid Login',
+      scope: 'invalid Login',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:49:21.041Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:49:21.136Z',
+        uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:49:21.137Z',
+        uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 2,
+        test_run_uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef'
+      }
+    ]
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '143aafb8-8cc5-4e9e-bae8-39338b2b4bef',
+      name: 'invalid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          "  await page.goto('https://practice.expandtesting.com/login');\n" +
+          "  await page.locator('#username').type('practice');\n" +
+          "  await page.locator('#password').type('SuperSecretPasswordrt!');\n" +
+          "  await page.locator('#submit-login').click();\n" +
+          "  await expect(page.locator('#flash')).toContainText('Your password is invalid!');\n" +
+          '}'
+      },
+      identifier: 'invalid Login',
+      scope: 'invalid Login',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'failed',
+      duration_in_ms: 64,
+      started_at: '2026-05-20T03:49:21.041Z',
+      finished_at: '2026-05-20T03:49:21.105Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js invalid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  }
+] to 22876:0
+2026-05-20T03:49:21.505Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:49:23.118Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+    name: 'valid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        `  const username = page.locator("[name='user-name']");\n` +
+        `  const password = page.locator("[name='password']");\n` +
+        `  const submitButton = page.locator("input[type='submit']");\n` +
+        "  await page.goto('https://www.saucedemo.com/');\n" +
+        "  await username.type('standard_user');\n" +
+        "  await password.type('secret_sauce');\n" +
+        '  await submitButton.click();\n' +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+        `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+        "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+        "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+        '\n' +
+        "  await page.locator('.shopping_cart_link').click();\n" +
+        `  await page.locator("[name='checkout']").click();\n` +
+        `  await page.locator("[name='firstName']").type('John');\n` +
+        `  await page.locator("[name='lastName']").type('Doe');\n` +
+        `  await page.locator("[name='postalCode']").type('12345');\n` +
+        `  await page.locator("[name='continue']").click();\n` +
+        '  console.log("clciked on continue button");\n' +
+        `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+        '  console.log("Total price is correct");\n' +
+        `  await page.locator("[name='finish']").click();\n` +
+        '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+        '  console.log("Order is completed successfully");\n' +
+        '}'
+    },
+    identifier: 'valid Login',
+    scope: 'valid Login',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:49:23.097Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:23.192Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  onTestSessionEvent: empty platform for driver=8ec50fa677826dfd101648c0586766a1ca1f1b74e5627916fe9a8068b4aab0d8 platform={}
+2026-05-20T03:49:23.202Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:23.186Z',
+      uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:23.187Z',
+      uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 2,
+      test_run_uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f'
+    }
+  ]
+} to 22876:0
+2026-05-20T03:49:23.208Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+    name: 'valid Login',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        '  // playwright test code with proxies, cookies and other data\n' +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        `  const username = page.locator("[name='user-name']");\n` +
+        `  const password = page.locator("[name='password']");\n` +
+        `  const submitButton = page.locator("input[type='submit']");\n` +
+        "  await page.goto('https://www.saucedemo.com/');\n" +
+        "  await username.type('standard_user');\n" +
+        "  await password.type('secret_sauce');\n" +
+        '  await submitButton.click();\n' +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+        `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+        `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+        "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+        "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+        '\n' +
+        "  await page.locator('.shopping_cart_link').click();\n" +
+        `  await page.locator("[name='checkout']").click();\n` +
+        `  await page.locator("[name='firstName']").type('John');\n` +
+        `  await page.locator("[name='lastName']").type('Doe');\n` +
+        `  await page.locator("[name='postalCode']").type('12345');\n` +
+        `  await page.locator("[name='continue']").click();\n` +
+        '  console.log("clciked on continue button");\n' +
+        `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+        '  console.log("Total price is correct");\n' +
+        `  await page.locator("[name='finish']").click();\n` +
+        '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+        '  console.log("Order is completed successfully");\n' +
+        '}'
+    },
+    identifier: 'valid Login',
+    scope: 'valid Login',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 61,
+    started_at: '2026-05-20T03:49:23.097Z',
+    finished_at: '2026-05-20T03:49:23.158Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:23.505Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Processing batch event [
+  {
+    event_type: 'TestRunStarted',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+      name: 'valid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          `  const username = page.locator("[name='user-name']");\n` +
+          `  const password = page.locator("[name='password']");\n` +
+          `  const submitButton = page.locator("input[type='submit']");\n` +
+          "  await page.goto('https://www.saucedemo.com/');\n" +
+          "  await username.type('standard_user');\n" +
+          "  await password.type('secret_sauce');\n" +
+          '  await submitButton.click();\n' +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+          `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+          "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+          "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+          '\n' +
+          "  await page.locator('.shopping_cart_link').click();\n" +
+          `  await page.locator("[name='checkout']").click();\n` +
+          `  await page.locator("[name='firstName']").type('John');\n` +
+          `  await page.locator("[name='lastName']").type('Doe');\n` +
+          `  await page.locator("[name='postalCode']").type('12345');\n` +
+          `  await page.locator("[name='continue']").click();\n` +
+          '  console.log("clciked on continue button");\n' +
+          `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+          '  console.log("Total price is correct");\n' +
+          `  await page.locator("[name='finish']").click();\n` +
+          '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+          '  console.log("Order is completed successfully");\n' +
+          '}'
+      },
+      identifier: 'valid Login',
+      scope: 'valid Login',
+      scopes: [],
+      custom_metadata: undefined,
+      meta: {},
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'pending',
+      duration_in_ms: null,
+      started_at: '2026-05-20T03:49:23.097Z',
+      failure: undefined,
+      failure_type: undefined,
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  },
+  {
+    event_type: 'LogCreated',
+    logs: [
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:49:23.186Z',
+        uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+        kind: 'TEST_STEP',
+        message: 'fixture: browser',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        test_run_uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f'
+      },
+      {
+        testFrameworkName: 'Playwright',
+        testFrameworkVersion: '1.49.1',
+        testFrameworkState: 'TEST',
+        timestamp: '2026-05-20T03:49:23.187Z',
+        uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+        kind: 'TEST_STEP',
+        message: 'fixture: __browserstack_workerHook',
+        level: 'passed',
+        fileName: '',
+        fileSize: Long { low: 0, high: 0, unsigned: false },
+        filePath: '',
+        attachmentType: '',
+        duration: 2,
+        test_run_uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f'
+      }
+    ]
+  },
+  {
+    event_type: 'TestRunFinished',
+    logs: [],
+    test_run: {
+      type: 'test',
+      framework: 'Playwright',
+      uuid: '174fde47-723d-4ed3-ba30-7ef5a01d996f',
+      name: 'valid Login',
+      body: {
+        lang: 'javascript',
+        code: 'async ({\n' +
+          '  browser\n' +
+          '}) => {\n' +
+          '  // playwright test code with proxies, cookies and other data\n' +
+          '  const context = await browser.newContext();\n' +
+          '  const page = await context.newPage();\n' +
+          `  const username = page.locator("[name='user-name']");\n` +
+          `  const password = page.locator("[name='password']");\n` +
+          `  const submitButton = page.locator("input[type='submit']");\n` +
+          "  await page.goto('https://www.saucedemo.com/');\n" +
+          "  await username.type('standard_user');\n" +
+          "  await password.type('secret_sauce');\n" +
+          '  await submitButton.click();\n' +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[6]").click();\n` +
+          `  await page.locator("(//button[contains(text(),'Add to cart')])[1]").click();\n` +
+          `  await expect(page.locator("[class='shopping_cart_badge']")).toHaveText('2');\n` +
+          "  console.log(await page.locator('.inventory_item_name').nth(5).textContent()); // 6th item (0-based)\n" +
+          "  console.log(await page.locator('.inventory_item_name').nth(0).textContent()); // 1st item\n" +
+          '\n' +
+          "  await page.locator('.shopping_cart_link').click();\n" +
+          `  await page.locator("[name='checkout']").click();\n` +
+          `  await page.locator("[name='firstName']").type('John');\n` +
+          `  await page.locator("[name='lastName']").type('Doe');\n` +
+          `  await page.locator("[name='postalCode']").type('12345');\n` +
+          `  await page.locator("[name='continue']").click();\n` +
+          '  console.log("clciked on continue button");\n' +
+          `  await expect(page.locator(".summary_total_label")).toHaveText('Total: $49.66');\n` +
+          '  console.log("Total price is correct");\n' +
+          `  await page.locator("[name='finish']").click();\n` +
+          '  await expect(page.locator(".complete-header")).toHaveText("Thank you for your order!");\n' +
+          '  console.log("Order is completed successfully");\n' +
+          '}'
+      },
+      identifier: 'valid Login',
+      scope: 'valid Login',
+      scopes: [],
+      custom_metadata: {},
+      meta: { steps: [] },
+      file_name: 'tests\\practice.spec.js',
+      vc_filepath: '',
+      location: 'tests\\practice.spec.js',
+      result: 'failed',
+      duration_in_ms: 61,
+      started_at: '2026-05-20T03:49:23.097Z',
+      finished_at: '2026-05-20T03:49:23.158Z',
+      failure: [
+        {
+          backtrace: [
+            "Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe",
+            '╔═════════════════════════════════════════════════════════════════════════╗',
+            '║ Looks like Playwright Test or Playwright was just installed or updated. ║',
+            '║ Please run the following command to download new browsers:              ║',
+            '║                                                                         ║',
+            '║     npx playwright install                                              ║',
+            '║                                                                         ║',
+            '║ <3 Playwright Team                                                      ║',
+            '╚═════════════════════════════════════════════════════════════════════════╝'
+          ],
+          expanded: [
+            "message: Error: browserType.launch: Executable doesn't exist at C:\\Users\\enque\\AppData\\Local\\ms-playwright\\firefox-1466\\firefox\\firefox.exe\n" +
+              '╔═════════════════════════════════════════════════════════════════════════╗\n' +
+              '║ Looks like Playwright Test or Playwright was just installed or updated. ║\n' +
+              '║ Please run the following command to download new browsers:              ║\n' +
+              '║                                                                         ║\n' +
+              '║     npx playwright install                                              ║\n' +
+              '║                                                                         ║\n' +
+              '║ <3 Playwright Team                                                      ║\n' +
+              '╚═════════════════════════════════════════════════════════════════════════╝',
+            'location: undefined'
+          ]
+        }
+      ],
+      failure_type: 'UnhandledError',
+      failure_reason: null,
+      retry_of: null,
+      tags: [],
+      customRerunParam: { rerun_name: ' firefox practice.spec.js valid Login' },
+      hooks: [],
+      product_map: {
+        observability: true,
+        accessibility: false,
+        percy: false,
+        automate: true,
+        app_automate: false,
+        lts: false
+      }
+    }
+  }
+] to 22876:0
+2026-05-20T03:49:23.506Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:49:25.200Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunStarted',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+    name: '@Web client App Login ',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        "  const email = 'mukeshbalodi5@gmail.com';\n" +
+        "  const password = 'Hello@123';\n" +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+        "  await page.locator('#userEmail').type(email);\n" +
+        "  await page.locator('#userPassword').type(password);\n" +
+        `  await page.locator("[value='Login']").click();\n` +
+        `  await expect(page).toHaveTitle("Let's Shop");\n` +
+        `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+        `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'ORDERS'\n" +
+        '  }).hover();\n' +
+        '  console.log("hovered on Cart icon");\n' +
+        "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+        '  console.log("Clicked on View button");\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).check();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+        '  }\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+        '  }\n' +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'orders'\n" +
+        '  }).click();\n' +
+        '  console.log("Clicked on Orders button");\n' +
+        '  //await page.waitForTimeout(5000);\n' +
+        '}'
+    },
+    identifier: '@Web client App Login ',
+    scope: '@Web client App Login ',
+    scopes: [],
+    custom_metadata: undefined,
+    meta: {},
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'pending',
+    duration_in_ms: null,
+    started_at: '2026-05-20T03:49:25.187Z',
+    failure: undefined,
+    failure_type: undefined,
+    failure_reason: null,
+    retry_of: null,
+    tags: [ 'Web' ],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js @Web client App Login ' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:25.292Z CLI warn [TEST REPORTING AND ANALYTICS:node]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  onTestSessionEvent: empty platform for driver=8734ef2d8c3411755d249a919b4da9a5a6930038942e294ecf8ffea3d517db1e platform={}
+2026-05-20T03:49:25.302Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'LogCreated',
+  logs: [
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:25.286Z',
+      uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+      kind: 'TEST_STEP',
+      message: 'fixture: browser',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      test_run_uuid: '3079f259-d02b-4342-9b3a-54d0819053f7'
+    },
+    {
+      testFrameworkName: 'Playwright',
+      testFrameworkVersion: '1.49.1',
+      testFrameworkState: 'TEST',
+      timestamp: '2026-05-20T03:49:25.287Z',
+      uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+      kind: 'TEST_STEP',
+      message: 'fixture: __browserstack_workerHook',
+      level: 'passed',
+      fileName: '',
+      fileSize: [Long],
+      filePath: '',
+      attachmentType: '',
+      duration: 2,
+      test_run_uuid: '3079f259-d02b-4342-9b3a-54d0819053f7'
+    }
+  ]
+} to 22876:0
+2026-05-20T03:49:25.309Z CLI info [testhub:request-queue-handler]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Added the event {
+  event_type: 'TestRunFinished',
+  logs: [],
+  test_run: {
+    type: 'test',
+    framework: 'Playwright',
+    uuid: '3079f259-d02b-4342-9b3a-54d0819053f7',
+    name: '@Web client App Login ',
+    body: {
+      lang: 'javascript',
+      code: 'async ({\n' +
+        '  browser\n' +
+        '}) => {\n' +
+        "  const email = 'mukeshbalodi5@gmail.com';\n" +
+        "  const password = 'Hello@123';\n" +
+        '  const context = await browser.newContext();\n' +
+        '  const page = await context.newPage();\n' +
+        "  await page.goto('https://rahulshettyacademy.com/client/#/auth/login');\n" +
+        "  await page.locator('#userEmail').type(email);\n" +
+        "  await page.locator('#userPassword').type(password);\n" +
+        `  await page.locator("[value='Login']").click();\n` +
+        `  await expect(page).toHaveTitle("Let's Shop");\n` +
+        `  await page.locator('button:has-text("Cart")').nth(0).click();\n` +
+        `  await expect(page.locator('button:has-text("Cart") label')).toHaveText('1');\n` +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'ORDERS'\n" +
+        '  }).hover();\n' +
+        '  console.log("hovered on Cart icon");\n' +
+        "  // await page.getByRole('button', { name: 'View' }).nth(0).click();\n" +
+        '  console.log("Clicked on View button");\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).check();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is checked`);\n' +
+        '  }\n' +
+        '  for (let i = 0; i < 5; i++) {\n' +
+        "    await page.getByRole('checkbox').nth(i).uncheck();\n" +
+        "    await expect(page.getByRole('checkbox').nth(i)).not.toBeChecked();\n" +
+        '    console.log(`Checkbox ${i + 1} is unchecked`);\n' +
+        '  }\n' +
+        "  await page.getByRole('button', {\n" +
+        "    name: 'orders'\n" +
+        '  }).click();\n' +
+        '  console.log("Clicked on Orders button");\n' +
+        '  //await page.waitForTimeout(5000);\n' +
+        '}'
+    },
+    identifier: '@Web client App Login ',
+    scope: '@Web client App Login ',
+    scopes: [],
+    custom_metadata: {},
+    meta: { steps: [] },
+    file_name: 'tests\\practice.spec.js',
+    vc_filepath: '',
+    location: 'tests\\practice.spec.js',
+    result: 'failed',
+    duration_in_ms: 65,
+    started_at: '2026-05-20T03:49:25.187Z',
+    finished_at: '2026-05-20T03:49:25.252Z',
+    failure: [ [Object] ],
+    failure_type: 'UnhandledError',
+    failure_reason: null,
+    retry_of: null,
+    tags: [ 'Web' ],
+    customRerunParam: { rerun_name: ' firefox practice.spec.js @Web client App Login ' },
+    hooks: [],
+    product_map: {
+      observability: true,
+      accessibility: false,
+      percy: false,
+      automate: true,
+      app_automate: false,
+      lts: false
+    }
+  }
+} to 22876:0
+2026-05-20T03:49:25.431Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making GET request to https://api.browserstack.com
+2026-05-20T03:49:25.435Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://collector-observability.browserstack.com
+2026-05-20T03:49:26.167Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making PUT request to https://collector-observability.browserstack.com
+2026-05-20T03:49:26.934Z CLI info [testhub:module]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  stopBuild: hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt request={"finished_at":"2026-05-20T03:49:25.431Z","finished_metadata":[],"custom_metadata":{}} response={"data":""}
+2026-05-20T03:49:26.936Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://api.browserstack.com
+2026-05-20T03:49:27.226Z CLI info [TEST REPORTING AND ANALYTICS:module]  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  Visit https://automation.browserstack.com/builds/hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt to view build report, insights, and many more debugging information all at one place!
+2026-05-20T03:49:27.292Z CLI info  [hnmlr8xlwqju6yb3cgx2z3jqdr9pivujjydgq3rt]  [9ddb4cb9-cd49-4453-9ca1-06c0074c9dbb]  [PRODUCTION] Making POST request to https://eds.browserstack.com

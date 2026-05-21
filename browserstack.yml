@@ -1,0 +1,18 @@
+version: 1
+browserstack:
+  userName: env.BROWSERSTACK_USERNAME
+  accessKey: env.BROWSERSTACK_ACCESS_KEY
+  projectName: SaintGPlaywrightScrapper
+  buildName: Playwright Build
+  local: true
+  video: true
+  networkLogs: true
+  playwright:
+    testDir: tests
+    browsers:
+      - chromium
+      - firefox
+      - webkit
+    testMatch:
+      - "**/*.spec.ts"
+    timeout: 300000
